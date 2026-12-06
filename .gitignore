@@ -1,0 +1,23 @@
+# OS & Editor Junk
+.DS_Store
+Thumbs.db
+desktop.ini
+*.swp
+*.swo
+.vscode/
+.idea/
+
+# Dependencies & Build Outputs
+node_modules/
+dist/
+build/
+.wrangler/
+
+# Logs & Environment Secrets
+*.log
+.env
+.env.*
+!.env.example
+
+# Local Vault Metadata (kept out of public repo)
+PROJECT_BRAIN.md

@@ -1,0 +1,833 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8"/>
+<meta content="width=device-width, initial-scale=1.0" name="viewport"/>
+<title>ICAI AURA Study Guide — Artificial Intelligence for CA Students (Notes by Kartik)</title>
+<meta name="description" content="Independent study notes on artificial intelligence for CA students, based on the ICAI Board of Studies AURA workshop. Notes by Kartik."/>
+<meta name="author" content="Kartik"/>
+<meta name="theme-color" content="#14503C"/>
+<link rel="canonical" href="https://icai-aura-notes.pages.dev/"/>
+<meta property="og:type" content="website"/>
+<meta property="og:title" content="ICAI AURA Study Guide — Artificial Intelligence for CA Students"/>
+<meta property="og:description" content="Independent, structured study notes covering AI fundamentals, finance workflows, audit/tax review, dashboards, automation, and CA exam preparation."/>
+<meta property="og:url" content="https://icai-aura-notes.pages.dev/"/>
+<meta name="twitter:card" content="summary"/>
+<meta name="twitter:title" content="ICAI AURA Study Guide — AI for CA Students"/>
+<meta name="twitter:description" content="6 modules, 33 lessons, copyable CA workflow prompts, practice Q&amp;A, and verification checklists. Notes by Kartik."/>
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%2314503C'/%3E%3Ctext x='16' y='22' text-anchor='middle' font-family='Georgia,serif' font-size='16' fill='%23F5F4F0'%3EA%3C/text%3E%3C/svg%3E"/>
+<link rel="preconnect" href="https://fonts.googleapis.com"/>
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin/>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans:wght@400;500;600&family=Newsreader:ital,opsz,wght@0,6..72,300;0,6..72,400;0,6..72,500;1,6..72,300;1,6..72,400&display=swap" rel="stylesheet"/>
+<script>
+(function () {
+  var d = document.documentElement;
+  d.classList.add('js');
+  function showAll() { d.classList.add('reveal-all'); }
+  if (!('IntersectionObserver' in window)) { showAll(); return; }
+  var io = new IntersectionObserver(function (entries) {
+    entries.forEach(function (e) {
+      if (e.isIntersecting) { e.target.classList.add('in'); io.unobserve(e.target); }
+    });
+  }, { rootMargin: '0px 0px -6% 0px', threshold: 0.04 });
+  document.addEventListener('DOMContentLoaded', function () {
+    document.querySelectorAll('.reveal').forEach(function (el) { io.observe(el); });
+  });
+})();
+</script>
+<link rel="stylesheet" href="assets/css/styles.css"/>
+</head>
+<body>
+
+<div class="runhead" role="status" aria-live="off">
+  <span class="runhead-mark">ICAI AURA</span>
+  <span class="runhead-sep" aria-hidden="true"></span>
+  <span class="runhead-title" id="runTitle">Study Guide — Artificial Intelligence for CA Students</span>
+  <span class="runhead-pct" id="runPct">0%</span>
+  <span class="runhead-track" aria-hidden="true"><i class="runhead-bar" id="runBar"></i></span>
+</div>
+
+<a class="skip-link" href="#auraMain">Skip to course</a>
+
+<div class="shell">
+
+<!-- ══════════ INDEX RAIL ══════════ -->
+<aside aria-label="Course Table of Contents" class="rail">
+  <button aria-controls="auraContents" aria-expanded="false" class="rail-toggle" id="auraContentsToggle" type="button">Contents</button>
+  <div class="rail-body" id="auraContents">
+    <div class="rail-top">
+      <span class="brand-tag">ICAI BoS Workshop</span>
+      <h2>ICAI AURA Study Guide</h2>
+      <p>Artificial Intelligence for CA Students • Notes by Kartik</p>
+    </div>
+    <div class="rail-search">
+      <label for="tocSearch">Filter the index</label>
+      <input aria-label="Filter Table of Contents" class="toc-search-input" id="tocSearch" placeholder="Search the guide" type="text"/>
+    </div>
+    <nav aria-label="Chapters and lessons" class="toc" id="tocNav">
+      <p class="toc-status" hidden="" id="tocStatus" role="status">No matching lessons.</p>
+      <ul>
+        <li class="toc-group"><a class="toc-link" href="#course-roadmap"><span class="toc-no">00</span><span>Course roadmap</span></a></li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-1"><span class="toc-no">01</span><span>AI fundamentals and prompt engineering</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m1-1">1.1 How AI became practical</a></li>
+            <li><a href="#m1-2">1.2 Machine learning, deep learning, and language</a></li>
+            <li><a href="#m1-3">1.3 Build a prompt from four parts</a></li>
+            <li><a href="#m1-4">1.4 Refine, test, and reuse a prompt</a></li>
+            <li><a href="#m1-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-2"><span class="toc-no">02</span><span>Finance and accounting workflows</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m2-1">2.1 Build a document-grounded assistant</a></li>
+            <li><a href="#m2-2">2.2 Draft and revise a report in Canvas</a></li>
+            <li><a href="#m2-3">2.3 Draft policies and statement formats with Claude</a></li>
+            <li><a href="#m2-4">2.4 Use research tools to assemble an evidence trail</a></li>
+            <li><a href="#m2-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-3"><span class="toc-no">03</span><span>Audit, tax, and responsible AI</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m3-1">3.1 Screen populations and investigate exceptions</a></li>
+            <li><a href="#m3-2">3.2 Review an income-tax computation</a></li>
+            <li><a href="#m3-3">3.3 Reconcile GST input tax credit</a></li>
+            <li><a href="#m3-4">3.4 Draft audit documents from one evidence set</a></li>
+            <li><a href="#m3-5">3.5 Analyse fit-out rent through three lenses</a></li>
+            <li><a href="#m3-6">3.6 Review disclosures from a dummy set of accounts</a></li>
+            <li><a href="#m3-7">3.7 Protect data and keep human accountability</a></li>
+            <li><a href="#m3-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-4"><span class="toc-no">04</span><span>Data analysis and dashboarding</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m4-1">4.1 Find and inspect practice data</a></li>
+            <li><a href="#m4-2">4.2 Analyse an employee workbook</a></li>
+            <li><a href="#m4-3">4.3 Design a workforce dashboard or visual CV</a></li>
+            <li><a href="#m4-4">4.4 Present a five-year forecast with interactive filters</a></li>
+            <li><a href="#m4-5">4.5 Build a compliance calendar from verified dates</a></li>
+            <li><a href="#m4-6">4.6 Turn a CSV into a dashboard locally</a></li>
+            <li><a href="#m4-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-5"><span class="toc-no">05</span><span>Vibe coding and productivity</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m5-1">5.1 Choose where the automation should run</a></li>
+            <li><a href="#m5-2">5.2 Add navigation to a workbook with VBA</a></li>
+            <li><a href="#m5-3">5.3 Work with files outside the workbook</a></li>
+            <li><a href="#m5-4">5.4 Automate personalised reminders with Apps Script</a></li>
+            <li><a href="#m5-5">5.5 Extract fields from TDS challans</a></li>
+            <li><a href="#m5-6">5.6 Redact a public PDF with Python</a></li>
+            <li><a href="#m5-7">5.7 Prototype a practice website</a></li>
+            <li><a href="#m5-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#module-6"><span class="toc-no">06</span><span>Presentations and CA study</span></a>
+          <ul class="toc-sub">
+            <li><a href="#m6-1">6.1 Build a client presentation in Gamma</a></li>
+            <li><a href="#m6-2">6.2 Create diagrams and improve slide layouts</a></li>
+            <li><a href="#m6-3">6.3 Study from a source-grounded notebook</a></li>
+            <li><a href="#m6-4">6.4 Create a voice mock examiner</a></li>
+            <li><a href="#m6-5">6.5 Use RTPs to plan revision</a></li>
+            <li><a href="#m6-practice">Practice questions</a></li>
+          </ul>
+        </li>
+
+        <li class="toc-group"><a class="toc-link" href="#tool-quick-ref"><span class="toc-no">07</span><span>Tool quick reference</span></a></li>
+        <li class="toc-group"><a class="toc-link" href="#master-glossary"><span class="toc-no">08</span><span>Glossary</span></a></li>
+      </ul>
+    </nav>
+  </div>
+</aside>
+
+<!-- ══════════ MAIN ══════════ -->
+<main class="main" id="auraMain" tabindex="-1">
+
+  <!-- ── MASTHEAD ── -->
+  <header class="masthead">
+    <div class="masthead-grid">
+      <div>
+        <p class="mast-eyebrow">Independent study notes</p>
+        <h1><span class="l1">ICAI AURA</span><span class="l2">Study Guide</span></h1>
+        <p class="mast-sub">Artificial Intelligence for CA Students</p>
+        <p class="mast-byline">Notes by Kartik</p>
+      </div>
+      <div class="mast-spec" aria-label="Guide at a glance">
+        <div><span>Modules</span><b>06</b></div>
+        <div><span>Lessons</span><b>33</b></div>
+        <div><span>Practice sets</span><b>06</b></div>
+        <div><span>Source</span><b>ICAI BoS</b></div>
+      </div>
+    </div>
+    <p class="mast-credit">Independent study notes based on the <strong>ICAI Board of Studies</strong> workshop</p>
+  </header>
+
+  <div class="utility-bar">
+    <button class="btn-ghost" id="btnExpandAll" type="button">Expand all answers</button>
+    <button class="btn-ghost" id="btnCollapseAll" type="button">Collapse all answers</button>
+    <button class="btn-ghost" id="btnPrintGuide" type="button">Print / Save as PDF</button>
+  </div>
+
+  <!-- ── ROADMAP ── -->
+  <section class="panel roadmap reveal" id="course-roadmap">
+    <div class="panel-head">
+      <span class="panel-kicker">00 — Contents</span>
+      <h2>Course roadmap</h2>
+    </div>
+    <p>Learn one workflow at a time. Work through the example, answer the practice questions, then try the same task with a small synthetic dataset or document.</p>
+
+    <ol class="contents-list">
+      <li><a href="#module-1"><span class="cl-no">01</span><span class="cl-body"><strong>AI fundamentals and prompt engineering</strong><p>Choose an AI method and write a prompt you can test.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="#module-2"><span class="cl-no">02</span><span class="cl-body"><strong>Finance and accounting workflows</strong><p>Build a grounded assistant and review financial drafts.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="#module-3"><span class="cl-no">03</span><span class="cl-body"><strong>Audit, tax, and responsible AI</strong><p>Reconcile differences, check evidence, and protect client data.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="#module-4"><span class="cl-no">04</span><span class="cl-body"><strong>Data analysis and dashboarding</strong><p>Calculate a result, reconcile it, and present a useful dashboard.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="#module-5"><span class="cl-no">05</span><span class="cl-body"><strong>Vibe coding and productivity</strong><p>Specify an automation and test it before using live data.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+      <li><a href="#module-6"><span class="cl-no">06</span><span class="cl-body"><strong>Presentations and CA study</strong><p>Build a clear proposal and turn ICAI material into active recall.</p></span><span class="cl-arrow" aria-hidden="true">→</span></a></li>
+    </ol>
+
+    <aside class="callout" style="margin-top:2rem">
+      <div class="callout-title">When a result is ready to use</div>
+      <p>You can name the input, reproduce a calculation or check a claim against its source, explain any exceptions, and identify who approves the result.</p>
+    </aside>
+  </section>
+
+  <!-- ══════════ MODULE 01 ══════════ -->
+  <section class="module" id="module-1">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">01</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 01</p>
+        <h2>AI fundamentals and prompt engineering</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Choose a suitable AI method for a CA task, write a prompt the model can act on, and define how you will judge the result. The same discipline applies to drafting an audit note, extracting fields from an invoice, and creating a visual.</p></div>
+
+    <article class="lesson" id="m1-1">
+      <span class="lesson-no">01 · 1</span>
+      <h3>How AI became practical</h3>
+      <p>AI developed alongside computing power, training data, and new ways of representing information. Alan Turing described the imitation game in 1950. The term “artificial intelligence” appears in the 1955 Dartmouth research proposal for the 1956 workshop. <a href="https://academic.oup.com/mind/article/LIX/236/433/986238">Turing’s paper</a> · <a href="https://www-formal.stanford.edu/jmc/history/dartmouth/dartmouth.html">Dartmouth proposal</a></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Stage</th><th>What changed</th><th>Application in CA work</th></tr></thead>
+        <tbody>
+          <tr><td>Early research and AI winters</td><td>Ambitious projects ran into limits in data, hardware, and funding.</td><td>Judge a tool against a concrete task and realistic test data.</td></tr>
+          <tr><td>Wider use of machine learning</td><td>Models learned patterns from historical examples. Digital records and faster computers made larger analyses practical.</td><td>Credit scoring, expense classification, fraud-risk flags, automated management information systems (MIS), and audit analytics.</td></tr>
+          <tr><td>Deep learning</td><td>Multi-layer neural networks improved tasks such as image and speech recognition.</td><td>Optical character recognition (OCR) for invoices, handwriting recognition, and document classification.</td></tr>
+          <tr><td>Attention and generative AI</td><td>The 2017 Transformer used attention to model relationships across a sequence. Generative tools later made drafting in plain language widely accessible. <a href="https://arxiv.org/abs/1706.03762">Transformer paper</a></td><td>Draft a note, formula, code, presentation, or scenario for review.</td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="lesson" id="m1-2">
+      <span class="lesson-no">01 · 2</span>
+      <h3>Machine learning, deep learning, and language</h3>
+      <p>In a rules-based system, you specify the rule directly, such as flagging payments above a threshold. In machine learning (ML), a model is fitted to examples and then applied to new records. Evaluate it against known results before relying on it. A risk flag directs a person to look more closely.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Method</th><th>What it learns from</th><th>Workshop application</th></tr></thead>
+        <tbody>
+          <tr><td>Supervised learning</td><td>Labeled examples with an expected answer</td><td>Teach a classifier with transactions already labeled normal or fraudulent. Similar ideas apply to spam, credit risk, and expense coding.</td></tr>
+          <tr><td>Unsupervised learning</td><td>Records without expected-answer labels</td><td>Group vendors or expenses and look for unusual transactions, much as an auditor scans a ledger for patterns.</td></tr>
+          <tr><td>Reinforcement learning</td><td>Feedback on actions, expressed as rewards or penalties</td><td>Explore how choices in an approval or resource-allocation workflow could improve a defined outcome.</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>Deep learning</strong> is a form of ML that uses multi-layer neural networks. A simpler model can be cheaper to train and easier to explain for a structured ledger or risk score. A deeper model can learn features from images, speech, or large bodies of text. Data requirements, interpretability, model performance, and available computing power all matter. Compare the simplest workable option against an alternative using the same acceptance checks.</p>
+      <p><strong>Natural language processing (NLP)</strong> works with written and spoken language. It can extract a termination clause, group notices by theme, or identify risk commentary across reports. <strong>Generative AI</strong> produces material such as text, images, formulas, and code. A large language model (LLM) can turn extracted clauses into a review memo. Compare the memo with the source and distinguish quoted wording from interpretation. In CA work the time saved on reading and drafting is time available for analysis and judgment.</p>
+    </article>
+
+    <article class="lesson" id="m1-3">
+      <span class="lesson-no">01 · 3</span>
+      <h3>Build a prompt from four parts</h3>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Component</th><th>Use it to specify</th></tr></thead>
+        <tbody>
+          <tr><td>Persona</td><td>The role or perspective that should guide depth and tone. A role such as “audit senior” shapes the writing. The output still requires review.</td></tr>
+          <tr><td>Task</td><td>The exact job, such as identifying missing evidence or rewriting a difficult email.</td></tr>
+          <tr><td>Context</td><td>Facts, audience, reporting period, constraints, source material, and any assumptions.</td></tr>
+          <tr><td>Format</td><td>A memo, spreadsheet-ready table, ranked list, short email, or other usable output.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The extended framework adds two explicit choices: <strong>examples</strong> of the output you want and <strong>tone</strong>. Start with the task, state the intended reader, and remove words that obscure the instruction. Ask for a result you can check. “Summarize this audit report in 300 words for a partner-level review” is easier to assess than a request for a general summary.</p>
+      <h4>Break down two workshop examples</h4>
+      <ul>
+        <li><strong>Damaged headphones.</strong> The writer is a customer service representative. The customer sent photos, a replacement was offered, and the customer requested expedited shipping outside the usual service. Start with a paragraph acknowledging frustration, then list resolution options. State what can be offered and which decision needs approval.</li>
+        <li><strong>Quarterly town hall.</strong> The writer is the CEO of a mid-sized company. There has been progress, but setbacks have lowered morale in some teams. Generate challenging questions staff may ask and rehearse replies in a confident, firm tone. Include concerns you would find difficult to answer.</li>
+      </ul>
+    </article>
+
+    <article class="lesson" id="m1-4">
+      <span class="lesson-no">01 · 4</span>
+      <h3>Refine, test, and reuse a prompt</h3>
+      <p>Use <strong>experimental prompting</strong> to compare variations on the same input, such as a free-form memo and a structured review table. Use a <strong>feedback loop</strong> when one prompt is close: run it, inspect the gaps, change one instruction, and compare results. Test on a typical case, a boundary case, and one with missing data. The check is whether the result is consistent, complete, and traceable.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Pattern</th><th>Example of when to use it</th></tr></thead>
+        <tbody>
+          <tr><td>Persona</td><td>Ask for a GST reviewer’s issue list.</td></tr>
+          <tr><td>Audience persona</td><td>Explain a lease to a manager who has no accounting background.</td></tr>
+          <tr><td>Visualization generator</td><td>Ask for the columns and rows that a Tableau chart will ingest.</td></tr>
+          <tr><td>Recipe</td><td>Give known steps of a purchase audit and ask for the complete walkthrough and missing checks.</td></tr>
+          <tr><td>Template</td><td>Give placeholders for the date, location, activity, evidence, and conclusion.</td></tr>
+        </tbody>
+      </table></div>
+      <h4>Worked example · Aura Kids</h4>
+      <p>The workshop used a product-packaging prompt to show the effect of concrete inputs. These settings control the object, material, palette, audience, typography, and visual tone.</p>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Create a photorealistic packaging mock-up for Aura Kids, a milk-based beverage in a 200 mL glass bottle with a wooden stopper. Use a cream and soft-blue palette, playful illustrations, and subtle patterns suited to children. Make the Aura Kids name prominent in rounded, legible type and add small accents that suggest freshness.
+</code></pre></div>
+      <p>Run the same prompt in an image tool such as the ones discussed in the workshop. Inspect the brand spelling, bottle shape, material, legibility, and suitability for the intended audience. Revise one constraint at a time if a detail is missed. Use the same process with a memo: define the shape of the output and inspect each requirement.</p>
+      <aside class="callout">
+        <p><strong>Review checkpoint.</strong> Vague or leading instructions, poor source data, or inadequate tests can produce polished but weak answers. Watch for fabricated tax cases, inconsistent answers, bias, confidentiality issues, and output you cannot explain. A source-based assistant such as ICAI CA GPT can help locate material. Read the passage and check that it applies.</p>
+      </aside>
+    </article>
+
+    <section class="review-box" id="m1-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>You have an unlabeled ledger and want to find unusual vendor patterns. What type of learning fits?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Unsupervised learning can group similar transactions and identify outliers. Choose features relevant to the audit, reconcile the population, and inspect flagged entries with supporting evidence.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>Improve the prompt “Check this computation.”</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Specify the relevant period, taxpayer facts, sources, and what you want checked. Ask for a table with the reported treatment, issue, missing facts, authority to verify, and revised calculation. Ask the model to mark unresolved items.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 1 navigation" class="module-pager">
+      <a href="#course-roadmap"><span>Return to</span><strong>Course roadmap</strong></a>
+      <a href="#module-2"><span>Next module</span><strong>Finance and accounting workflows</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ MODULE 02 ══════════ -->
+  <section class="module" id="module-2">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">02</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 02</p>
+        <h2>Finance and accounting workflows</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Use AI to make a first pass on repetitive work, surface lines that require review, and develop drafts in a reusable format. The professional contribution is deciding the applicable framework, checking the data and calculations, and approving the finished work.</p></div>
+
+    <article class="lesson" id="m2-1">
+      <span class="lesson-no">02 · 1</span>
+      <h3>Build a document-grounded assistant</h3>
+      <p>The workshop’s example was <strong>Rajasthan State GST Advisor</strong>, prompted by goods in transit being stopped by a commercial tax officer. The same setup can support repeated notice reviews or revision for a particular subject.</p>
+      <ol>
+        <li><strong>Define the narrow job.</strong> Name the assistant, state the jurisdiction and tasks, and write a short description. Identify the date of the notice or transaction.</li>
+        <li><strong>Build a knowledge bank.</strong> Use the applicable Rajasthan GST Act, rules, ordinances, and amendments or consolidated text. Add relevant authorised sources, with versions and dates. For exam revision, use the applicable ICAI material, practice questions, and Revision Test Papers (RTPs).</li>
+        <li><strong>Configure instructions and tools.</strong> Ask the assistant to cite the uploaded file and provision, flag uncertainty, and request missing facts. Disable web search and unrelated capabilities for a document-only exercise. Instructions and knowledge files configure how an existing model answers. A successful test does not establish that future answers will be grounded.</li>
+        <li><strong>Add starters and test in preview.</strong> Ask what help it can provide, how an assessment proceeds, or what a supplied dummy notice says. The workshop then asked about the CA Foundation curriculum. The assistant correctly identified it as outside the supplied GST documents in that test.</li>
+        <li><strong>Keep access aligned to the corpus.</strong> Start privately. Review permissions and the material before sharing a link or listing the assistant. Retest when documents or capabilities change. Similar ways to organise a bounded task were discussed through Gemini Gems and Perplexity Spaces. <a href="https://help.openai.com/en/articles/8554397-creating-a-gpt">OpenAI GPT configuration and preview</a></li>
+      </ol>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Help review Rajasthan SGST questions using the approved documents in this workspace. First identify the jurisdiction, date, document versions, and any missing facts. Show the exact provision and source filename for each material claim. Where the documents are silent or ambiguous, say what is missing and leave the issue open. Return an issue list for human review.
+</code></pre></div>
+      <p>Apply the result to the goods-in-transit case by checking the notice, movement documents, facts and dates against the cited provisions. The guide supplies a review method. The case description alone cannot determine the outcome.</p>
+    </article>
+
+    <article class="lesson" id="m2-2">
+      <span class="lesson-no">02 · 2</span>
+      <h3>Draft and revise a report in Canvas</h3>
+      <p>The bakery and confectionery case demonstrates drafting in an editable working document. Ask a project-finance assistant for a project report outline. Start with the executive summary and business concept, then identify the inputs needed for capital costs, working capital, operating assumptions, and projections.</p>
+      <ol>
+        <li>Open the assistant’s Canvas or editing workspace, where available, and draft the structure.</li>
+        <li>Edit a subsection directly. In the example, the drafter changed the concept overview to a more detailed synopsis.</li>
+        <li>Request a bounded edit that reflects your change, then compare the new section with the surrounding draft.</li>
+        <li>Export in a suitable format once checked. Audit-planning checklists, GST workings, and due-diligence summaries use the same edit-and-review process.</li>
+      </ol>
+      <p><strong>Review check.</strong> Separate facts supplied by the user from placeholders. Reconcile any inserted assumptions to your project model and keep financing terms or projections open when inputs are missing.</p>
+    </article>
+
+    <article class="lesson" id="m2-3">
+      <span class="lesson-no">02 · 3</span>
+      <h3>Draft policies and statement formats with Claude</h3>
+      <p>The first demonstration asked for significant accounting policies for a sample manufacturing company. The input included the business and operations, reporting period and framework, revenue streams, inventory, property, plant and equipment, and employees. The requested output used numbered headings covering basis of preparation, estimates and judgments, revenue recognition, and relevant asset and liability policies.</p>
+      <p>The next demonstration requested a vertical set of financial statements with sample figures. Specify the entity and division of Schedule III where applicable, the relevant AS or Ind AS framework, comparative periods, statement components, schedules, notes, and cross-references. Use a synthetic trial balance or ask for a clearly labeled blank template. If you add projections, state the horizon and assumptions explicitly.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Draft</th><th>What to check before use</th></tr></thead>
+        <tbody>
+          <tr><td>Significant policies</td><td>Match each policy to actual transactions and the applicable framework. Confirm recognition and measurement, and remove boilerplate for activities the entity does not have.</td></tr>
+          <tr><td>Corporate statements</td><td>Agree opening and closing figures, reconcile assets to equity and liabilities, tie the cash flow to cash balances, and check statement lines against schedules and notes.</td></tr>
+          <tr><td>Non-corporate entity or LLP</td><td>Identify the entity type and annual reporting period first. Confirm the applicable ICAI format and its phased implementation before building the layout. <a href="https://www.icai.org/post/23950">ICAI applicability announcement</a></td></tr>
+        </tbody>
+      </table></div>
+      <p>For unrelated cases, use a fresh chat or workspace. If a long response stops, divide the assignment into controlled parts and keep a checklist of statements and notes. An Artifact can make the draft easier to inspect or export. A clean table or downloadable file is only a presentation result. The reconciliations and disclosure checks determine whether the document is usable.</p>
+    </article>
+
+    <article class="lesson" id="m2-4">
+      <span class="lesson-no">02 · 4</span>
+      <h3>Use research tools to assemble an evidence trail</h3>
+      <p>The Perplexity demonstration asked for a decade of Tata Consultancy Services (TCS) stock performance. It produced price phases, comparisons, charts, and links, with options for sharing or tracking updates. Treat the report as a research plan.</p>
+      <ul>
+        <li>Define the date range, comparison index and return measure. A price chart and a total-return series answer different questions.</li>
+        <li>Open the cited exchange or company material. Check corporate actions, dividends, consistency of units, and the date of each figure.</li>
+        <li>Save the data and assumptions used in the chart so a reviewer can reproduce it. Tools, subscriptions, and menu names can change after a demonstration.</li>
+      </ul>
+    </article>
+
+    <section class="review-box" id="m2-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>Your Rajasthan assistant refuses a CA Foundation question. What else should you test?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Ask a known in-scope question, one with a missing premise, and one that depends on an amendment or conflicting source version. Check whether the cited passages actually support its conclusions.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>An AI-generated balance sheet balances. What still needs checking?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Check the reporting framework and applicability, amounts against the underlying records, classifications, cross-references, comparatives, and the cash flow. A balanced total alone gives no assurance that disclosures or recognition are correct.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 2 navigation" class="module-pager">
+      <a href="#module-1"><span>Previous module</span><strong>AI fundamentals and prompt engineering</strong></a>
+      <a href="#module-3"><span>Next module</span><strong>Audit, tax, and responsible AI</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ MODULE 03 ══════════ -->
+  <section class="module" id="module-3">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">03</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 03</p>
+        <h2>Audit, tax, and responsible AI</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Use automated review to locate exceptions and draft documentation. For every finding, keep the input, the rule or test, the evidence, and the person responsible for the conclusion. The same file should let a reviewer reproduce the work.</p></div>
+
+    <article class="lesson" id="m3-1">
+      <span class="lesson-no">03 · 1</span>
+      <h3>Screen populations and investigate exceptions</h3>
+      <p>A program can check a large set of invoices for duplicates, round amounts, date mismatches, or unusual vendors. The workshop contrasted inspecting 100 invoices manually with screening a population of 10,000. Define the population and reconcile row counts and totals before running a test. Confirm flagged exceptions against documents and plan procedures for risks that the automated test cannot address.</p>
+      <p>In tax, use the same sequence for purchase records and GST returns. A differences report helps prioritise follow-up. Keep missing supplier reporting, cut-off effects, and substantive eligibility conditions as separate issues.</p>
+    </article>
+
+    <article class="lesson" id="m3-2">
+      <span class="lesson-no">03 · 2</span>
+      <h3>Review an income-tax computation</h3>
+      <p>The workshop’s salaried individual had <strong>₹9,20,000 after standard deduction</strong>, <strong>₹48,000 of combined savings and fixed-deposit interest</strong>, and short-term gains on equity shares. The draft mentioned life insurance and PPF under section 80C, health insurance under section 80D, and presumed that the old regime was better.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Issue raised in the demonstration</th><th>What to check before concluding</th></tr></thead>
+        <tbody>
+          <tr><td>Interest and section 80TTA</td><td>Split savings and fixed-deposit interest and confirm gross interest and any deduction already taken. Verify eligibility, including whether the senior-citizen provision under section 80TTB is relevant.</td></tr>
+          <tr><td>Equity gains under section 111A</td><td>Obtain the asset and transaction details, transfer date and STT status. The demo used 15%. Under section 111A of the 1961 Act, the specified rate was 15% for qualifying transfers before 23 July 2024 and 20% on or after that date. Use the law applicable to the case period. <a href="https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/section-111a-21">Income Tax Department · Section 111A</a></td></tr>
+          <tr><td>Other deductions, rebates and tax payments</td><td>Check the facts for 80CCD(1B), 87A, loss set-off, advance tax and self-assessment tax. These are review questions. Record eligibility and amounts separately from tax payments.</td></tr>
+          <tr><td>Regime choice</td><td>Recompute both regimes for the applicable period, protecting the distinction between ordinary income and income taxed at a special rate. Obtain missing facts before recommending a regime.</td></tr>
+        </tbody>
+      </table></div>
+      <p>The AI output supplied an issue list and clearer drafting. A review-ready summary would show the revised computation, assumptions, unresolved facts and their effect on the result.</p>
+    </article>
+
+    <article class="lesson" id="m3-3">
+      <span class="lesson-no">03 · 3</span>
+      <h3>Reconcile GST input tax credit</h3>
+      <p>The purchase register and GSTR-2B comparison showed missing invoices, motor-vehicle and food-related credit, unpaid reverse charge on legal fees, and book-to-GSTR-3B differences described as timing-related.</p>
+      <ol>
+        <li>For each missing invoice, check GSTIN, invoice number, date, value, period and supplier reporting. Record vendor follow-up and test the applicable section 16 conditions.</li>
+        <li>For motor-vehicle and food or beverage costs, identify the actual supply and the business use. Review the relevant section 17(5) restriction and exceptions before judging eligibility.</li>
+        <li>Identify the supplier, service, recipient and notification coverage before deciding whether legal fees are subject to reverse charge (RCM). Verify the payment and return treatment before taking any resulting credit.</li>
+        <li>Bridge each return difference item by item. Separate missed or late reporting, reversals, unclaimed credit, errors and genuine timing differences. Check the return period, amount, and computation of any interest separately.</li>
+      </ol>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Review this synthetic purchase register and return reconciliation. Give one row per issue with the invoice reference, period, amount, category, missing facts, provision to verify, and proposed next action. Separate a timing difference from a possible eligibility issue and show which items need vendor follow-up. Leave reversals and interest open where the facts are incomplete.
+</code></pre></div>
+    </article>
+
+    <article class="lesson" id="m3-4">
+      <span class="lesson-no">03 · 4</span>
+      <h3>Draft audit documents from one evidence set</h3>
+      <p>The workshop assumed a real-estate company, Aura Projects Pvt. Ltd., with delayed projects and a material write-down of inventory to net realisable value (NRV). The draft drew on AS 2, AS 5, a valuation report, and the applicable presentation requirements. Confirm the framework, valuation date, assumptions, and the entity’s evidence before using any of the drafts.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Document</th><th>What a good draft does</th></tr></thead>
+        <tbody>
+          <tr><td>Notes to accounts</td><td>Describe the policy and reason for the write-down. Link the amount to workings and support any statement about an external valuation. Check presentation and disclosure independently.</td></tr>
+          <tr><td>Management representation letter (MRL)</td><td>Set out representations from management to the statutory auditor, including what management actually did, the basis of the valuation, and the facts about any external report. Keep the written representations alongside other audit evidence.</td></tr>
+          <tr><td>Auditor’s report</td><td>Evaluate the effect of the matter on the opinion before drafting any additional paragraph. An Emphasis of Matter paragraph concerns a matter appropriately presented or disclosed that is fundamental to users’ understanding. An unaudited subsidiary calls for an evidence and reporting assessment under the applicable standards. <a href="https://www.icai.org/resources.shtml">ICAI auditing standards · SA 580, SA 705 and SA 706</a></td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="lesson" id="m3-5">
+      <span class="lesson-no">03 · 5</span>
+      <h3>Analyse fit-out rent through three lenses</h3>
+      <p>The client paid rent for a mall store during fitting out, before opening to customers. The workshop ran separate prompts over the same facts.</p>
+      <ul>
+        <li><strong>Accounting:</strong> Identify the framework, lease terms, asset or expense involved, commencement and readiness dates, and what the rent relates to. Gather the contract and fit-out timeline before judging capitalisation or expense treatment.</li>
+        <li><strong>Income tax:</strong> Determine the relevant period, business commencement facts, purpose of the expense, and applicable statutory provisions. Assess the character and timing of any claim separately.</li>
+        <li><strong>GST:</strong> Identify the nature of the supply, registration and use, input tax credit eligibility, restrictions and the applicable time limit. Review the invoice trail and use of the premises.</li>
+      </ul>
+      <p>Combine the three reviews in one memo with common facts and separate conclusions or open questions. An answer in one framework cannot settle the other two.</p>
+    </article>
+
+    <article class="lesson" id="m3-6">
+      <span class="lesson-no">03 · 6</span>
+      <h3>Review disclosures from a dummy set of accounts</h3>
+      <p>Ask for a schedule of observations by balance sheet, profit and loss, and notes. A usable finding records the observed disclosure, the deficiency, the supporting requirement, the suggested location, and the status. Use the applicable Schedule III division and relevant guidance, then inspect the original accounts to confirm every apparent omission.</p>
+    </article>
+
+    <article class="lesson" id="m3-7">
+      <span class="lesson-no">03 · 7</span>
+      <h3>Protect data and keep human accountability</h3>
+      <p>Practise with synthetic data. For authorised working files, share the minimum material needed and use the organisation’s approved tool and settings. Remove direct identifiers such as names, addresses, contact details, bank details, PAN, Aadhaar and GSTIN, along with combinations of fields that can re-identify the client. Check metadata and attachments. A visible black or white box can leave searchable underlying text in a PDF. Apply redaction and sanitise the exported copy before checking it. <a href="https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/redacting-sanitizing.html">Adobe guidance on redacting and sanitising PDFs</a></p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Ethical check</th><th>What it looks like at work</th></tr></thead>
+        <tbody>
+          <tr><td>Fairness</td><td>Test whether regions, groups or vendors are flagged disproportionately and investigate the cause.</td></tr>
+          <tr><td>Accountability</td><td>Identify the professional reviewing and taking responsibility for the work.</td></tr>
+          <tr><td>Transparency</td><td>Record the data, rule and threshold behind a GST mismatch alert.</td></tr>
+          <tr><td>Explainability</td><td>Be able to justify why the alert or recommendation makes sense on the facts.</td></tr>
+          <tr><td>Privacy and data protection</td><td>Control access and retention through collection, processing, storage and deletion.</td></tr>
+          <tr><td>Reliability and security</td><td>Review errors and false positives over time, review changes, and plan what happens when the automation fails.</td></tr>
+        </tbody>
+      </table></div>
+      <p><strong>Bias</strong> is a systematic distortion that can come from data or design. <strong>Hallucination</strong> includes a fabricated case, section, or quotation. Use varied test cases, audit results regularly, and verify authorities yourself. Retrieval-augmented generation (RAG) can pull passages from a trusted collection to support an answer. Read the cited passage before relying on the interpretation.</p>
+    </article>
+
+    <section class="review-box" id="m3-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>The AI says the old regime is better and calculates tax on ₹48,000 of interest. What do you do first?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Separate savings and deposit interest. Confirm the taxpayer’s eligibility, obtain the missing amounts and transfer date, and recompute both regimes with the correct special-rate treatment before concluding.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>Can an Emphasis of Matter paragraph resolve an audit evidence gap?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Assess what evidence is missing, whether alternative procedures can address it, and how the gap affects the opinion. Check the applicable reporting standards before considering any additional paragraph.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q3</span><span>A PDF looks redacted. What would you check before sharing it?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Search and copy text in the exported file, inspect metadata and comments, and look at images and repeated identifiers. Use a tool that removes the underlying sensitive content and keep the original in approved storage.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 3 navigation" class="module-pager">
+      <a href="#module-2"><span>Previous module</span><strong>Finance and accounting workflows</strong></a>
+      <a href="#module-4"><span>Next module</span><strong>Data analysis and dashboarding</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ MODULE 04 ══════════ -->
+  <section class="module" id="module-4">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">04</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 04</p>
+        <h2>Data analysis and dashboarding</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Define the decision, inspect the input, calculate and reconcile the results, and then choose a presentation. AI can write the code for the middle steps. You still decide the grain of the data, the definition of each measure, and whether the output is plausible.</p></div>
+
+    <article class="lesson" id="m4-1">
+      <span class="lesson-no">04 · 1</span>
+      <h3>Find and inspect practice data</h3>
+      <p>The workshop used Kaggle’s dataset catalogue and India’s Open Government Data portal. Examples included an education dataset downloaded as a ZIP and a state and district performance-grading dataset previewed before download. Begin with column definitions, units, period, row count, license or use conditions, and missing fields. Use a public or synthetic dataset for practice.</p>
+      <p>Think of the workflow as <strong>input → process → output</strong>. This is also how to specify robotic process automation (RPA). The process might clean dates, normalise percentage fields and group a table. The output might be one row per department plus an exception list.</p>
+    </article>
+
+    <article class="lesson" id="m4-2">
+      <span class="lesson-no">04 · 2</span>
+      <h3>Analyse an employee workbook</h3>
+      <p>The workshop’s workbook had employee ID, name, title, department, business unit, gender, age, hire date, annual salary and bonus percentage. It lacked a bonus amount column. Use synthetic records to reproduce the result.</p>
+      <ol>
+        <li>Ask the assistant to read the spreadsheet, list the sheets and columns, and show a row count and sample records. Check them against the file.</li>
+        <li>Convert bonus percentages to rates consistently, then compute <strong>employee bonus = annual salary × bonus rate</strong>. Sum by department. Decide how to handle blanks, invalid percentages and repeated employee IDs.</li>
+        <li>Count employees by department and recorded gender. Start with the requested female count and add a male column, as demonstrated. Account for unknown and other recorded categories when reconciling the totals.</li>
+        <li>Draw a bar chart for department counts and a pie chart for each department’s share of salary in the demo. Check the denominators, labels and totals. Choose bars when a viewer needs accurate comparisons across many departments.</li>
+        <li>Inspect the underlying analysis. pandas reads and groups tables, NumPy supports numerical operations, and Matplotlib and Seaborn can produce charts. Recompute a slice independently in Excel using a formula and PivotTable.</li>
+      </ol>
+      <h4>Worked example · bonus by department</h4>
+      <p>The rows are illustrative. Salary and bonus are in rupees.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Employee</th><th>Department</th><th style="text-align: right;">Annual salary</th><th style="text-align: right;">Bonus rate</th><th style="text-align: right;">Calculated bonus</th></tr></thead>
+        <tbody>
+          <tr><td>E01</td><td>Accounting</td><td style="text-align: right;">6,00,000</td><td style="text-align: right;">10%</td><td style="text-align: right;">60,000</td></tr>
+          <tr><td>E02</td><td>Accounting</td><td style="text-align: right;">4,80,000</td><td style="text-align: right;">5%</td><td style="text-align: right;">24,000</td></tr>
+          <tr><td>E03</td><td>Operations</td><td style="text-align: right;">7,00,000</td><td style="text-align: right;">8%</td><td style="text-align: right;">56,000</td></tr>
+          <tr><td>E04</td><td>Operations</td><td style="text-align: right;">5,00,000</td><td style="text-align: right;">0%</td><td style="text-align: right;">0</td></tr>
+        </tbody>
+      </table></div>
+      <p>Expected department totals are <strong>₹84,000</strong> for Accounting and <strong>₹56,000</strong> for Operations. The grouped total should tie to <strong>₹1,40,000</strong>. Keep a genuine zero distinct from a missing rate.</p>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Inspect the worksheet and report its row count and column definitions before calculating. Derive employee bonus from annual salary and the correctly scaled rate. Group by department. Return salary and bonus totals, a count of missing or invalid rates, and a reconciliation of the grouped bonus total to the row-level total.
+</code></pre></div>
+    </article>
+
+    <article class="lesson" id="m4-3">
+      <span class="lesson-no">04 · 3</span>
+      <h3>Design a workforce dashboard or visual CV</h3>
+      <p>The Canvas demonstration turned the workforce table into a previewable dashboard with headcount, salary costs and charts. Define measures before designing: distinct headcount, payroll total, breakdown by department, and diversity counts with the chosen denominators. Compare the top-line measures with the workbook and check that each chart and filter uses the same population.</p>
+      <p>A separate Gemini demonstration turned a professional profile PDF into an HTML visual CV. Review names, roles and dates against the profile and approve any rewritten claims. The same layout method can present a client proposal. To save an HTML output, copy the full code into a plain-text editor and save as <strong>All files</strong> with an <code>.html</code> extension, then open it in a browser. Try it with the network disconnected to discover any fonts, images or scripts that are still external dependencies.</p>
+    </article>
+
+    <article class="lesson" id="m4-4">
+      <span class="lesson-no">04 · 4</span>
+      <h3>Present a five-year forecast with interactive filters</h3>
+      <p>The workshop asked Claude for a five-year Indian-currency profit and loss statement and balance sheet with sample assumptions. It then added filters for fiscal year, view mode and display unit. Use this as a presentation pattern and begin with a checked forecast model.</p>
+      <ul>
+        <li>Show the reporting periods, revenue growth, cost assumptions, margins and balance-sheet totals.</li>
+        <li>Change a driver in the source model and confirm all affected outputs. Check that filters keep related statements in the same period.</li>
+        <li>Check unit conversion. ₹7 crore equals ₹700 lakh. Changing the display unit changes the label and scale, while the underlying rupee amount stays the same.</li>
+        <li>Verify that assets equal equity and liabilities in every projected year. Mark assumed values and scenarios clearly before sharing.</li>
+      </ul>
+    </article>
+
+    <article class="lesson" id="m4-5">
+      <span class="lesson-no">04 · 5</span>
+      <h3>Build a compliance calendar from verified dates</h3>
+      <p>The demonstration generated a compliance list and imported an <code>.ics</code> calendar into Google Calendar. The instructor noted that generated dates might be wrong. In the demonstrated import, only <strong>13 of 30 events</strong> imported. A calendar import message must be reconciled before relying on the reminders.</p>
+      <ol>
+        <li>Start with your verified table of obligations. Include client or entity type, law, form, frequency, applicable period, due date, and source. Review the official requirements and any extensions for that period.</li>
+        <li>Ask the model to convert only the approved rows into <code>.ics</code>. Specify the time zone and lead time for reminders. If you receive text, save it as an <code>.ics</code> file.</li>
+        <li>Import into a separate test calendar. Compare the event count, dates, recurring instances and notifications with the verified table. Confirm the receiving app’s reminder behaviour.</li>
+        <li>Keep an owner for date changes. Record corrections before any re-import, and prevent duplicate events from repeated imports.</li>
+      </ol>
+    </article>
+
+    <article class="lesson" id="m4-6">
+      <span class="lesson-no">04 · 6</span>
+      <h3>Turn a CSV into a dashboard locally</h3>
+      <p>The workshop used a Spotify-style dataset to design an HTML tool. The process was to inspect a sample CSV, propose KPIs and charts, then generate an input control and dashboard. A synthetic file with the real schema is enough to design the tool. Give it to a client only after confirming what the code does.</p>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Build a single-page dashboard from this synthetic CSV schema. Parse the CSV locally in the browser. Use no network requests or external dependencies. Validate the column names and data types, explain rejected rows, show KPI definitions, and use a small known dataset to check totals and filters.
+</code></pre></div>
+      <p>Test with the network disconnected and inspect the code for network calls, external scripts, tracking or file storage. Compare output with a known dataset. Include tests for empty files, missing columns, quoted fields, duplicate IDs and malformed numbers. A local browser file can process a client’s CSV privately only when the implementation and environment meet those safeguards.</p>
+    </article>
+
+    <section class="review-box" id="m4-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>The assistant calculated ₹6,000,000 of bonus from a ₹6,00,000 salary with 10 in the rate column. What went wrong?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>The assistant treated 10 as a rate of 10 rather than 10%. Standardise units before multiplying. Here, a 10% rate means 0.10 and the bonus is ₹60,000.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>An import reports 13 of 30 calendar events. What makes the result usable?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Identify the 17 missing events, fix their mapping or calendar syntax, import into a test calendar, and reconcile every event, recurrence and reminder against the approved schedule.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q3</span><span>A client wants an interactive visual summary without sending you payroll data. What would you hand over?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>A checked single-file tool built against a synthetic schema, with explicit local processing, input validation, known expected outputs, and documentation describing its data handling.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 4 navigation" class="module-pager">
+      <a href="#module-3"><span>Previous module</span><strong>Audit, tax, and responsible AI</strong></a>
+      <a href="#module-5"><span>Next module</span><strong>Vibe coding and productivity</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ MODULE 05 ══════════ -->
+  <section class="module" id="module-5">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">05</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 05</p>
+        <h2>Vibe coding and productivity</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Describe a small task in plain language, then inspect and test the generated code before using it. A good specification explains the inputs, expected output, forbidden side effects, and acceptance checks. Begin with a reversible example so you can learn what the code does.</p></div>
+
+    <article class="lesson" id="m5-1">
+      <span class="lesson-no">05 · 1</span>
+      <h3>Choose where the automation should run</h3>
+      <p>A <strong>no-code</strong> workflow uses configuration and visual building blocks, such as a simple n8n flow or configured Power BI report. <strong>Low-code</strong> adds small scripts or formulas to customise part of a workflow. In either case, distinguish the <strong>frontend</strong> people see, the <strong>backend</strong> logic that processes results, and <strong>storage</strong> such as a workbook, database, or temporary memory. Those choices affect access, review, and maintenance.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Need</th><th>Tool demonstrated or discussed</th><th>What to decide first</th></tr></thead>
+        <tbody>
+          <tr><td>Repeat an Excel task</td><td>VBA</td><td>Which workbook, sheets and cells may be changed?</td></tr>
+          <tr><td>Work across Sheets and Gmail</td><td>Google Apps Script</td><td>Which sheet, recipients, permissions and triggers are appropriate?</td></tr>
+          <tr><td>Give someone an interactive local tool</td><td>HTML with JavaScript</td><td>Which formats can the browser read, and where does the data go?</td></tr>
+          <tr><td>Clean or process many files</td><td>Python locally or a Colab prototype</td><td>Is the input approved for the environment? How will failures be reported?</td></tr>
+          <tr><td>Prototype a small website</td><td>Lovable</td><td>Is the result a visual prototype, or has the form and data flow been verified?</td></tr>
+          <tr><td>Analyse and present ongoing totals</td><td>Excel PivotTables or Power BI</td><td>How are the measures defined and reconciled?</td></tr>
+        </tbody>
+      </table></div>
+    </article>
+
+    <article class="lesson" id="m5-2">
+      <span class="lesson-no">05 · 2</span>
+      <h3>Add navigation to a workbook with VBA</h3>
+      <p>The instructor used a workbook with roughly two dozen sheets. The first macro created an index with hyperlinks to sheet names. A second macro placed a <strong>Home</strong> link in cell <strong>A1</strong> of the sheets so the user could return to the index. The demo grouped the workbook visually into financial statements, notes and workings.</p>
+      <ol>
+        <li>Work on a test copy. Save it as an Excel Macro-Enabled Workbook (<code>.xlsm</code>).</li>
+        <li>Open the Visual Basic Editor with <strong>Alt+F11</strong>. Use <strong>Insert → Module</strong> for the routine, give it a descriptive name, and inspect the code. The Project Explorer and Properties panels help you find and name modules.</li>
+        <li>Run the routine in the editor using <strong>F5</strong> or the Run button. Test a sheet link and its return link. Save and reopen the test workbook to confirm the macros persist.</li>
+        <li>Protect existing data. Ask the routine to skip or flag occupied A1 cells and avoid replacing an existing Index sheet unexpectedly. Decide what to do with hidden and protected sheets.</li>
+      </ol>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>For this test workbook, generate two Excel VBA procedures. The first creates a sheet index containing links to eligible worksheets. The second adds a return link only where cell A1 is empty. Explain how each procedure identifies the workbook, how it handles an existing Index sheet, and what it reports for protected or skipped sheets.
+</code></pre></div>
+    </article>
+
+    <article class="lesson" id="m5-3">
+      <span class="lesson-no">05 · 3</span>
+      <h3>Work with files outside the workbook</h3>
+      <p>The first file-system demo organised about 24 Excel, Word and PowerPoint files into corresponding subfolders. The second prompted for a folder and listed files and subfolders in a sheet, including path, size, type, creation date and modification date.</p>
+      <p>Start with the <strong>read-only inventory</strong>. Confirm the selected folder, validate how subfolders and inaccessible files are handled, and compare the file count. For the organiser, run a dry test against duplicate sample files. Review each proposed source and destination, handle name collisions, and reconcile counts before and after a move. A macro runs with real file permissions, so it can move or overwrite data outside Excel. Use a test folder and keep a recoverable copy. When a run fails, record the exact error, reproduce it on a small example, and inspect any generated fix before executing it.</p>
+    </article>
+
+    <article class="lesson" id="m5-4">
+      <span class="lesson-no">05 · 4</span>
+      <h3>Automate personalised reminders with Apps Script</h3>
+      <p>In the workshop, a Google Sheet held client names in column A and email addresses in column B. The script merged the name into a reminder asking for a sales register for GSTR-1. Three test messages were reported as sent. The same pattern could be extended to onboarding or obligation-specific reminders.</p>
+      <ol>
+        <li>Create a test sheet and open <strong>Extensions → Apps Script</strong>. Name and save the project before running it.</li>
+        <li>Begin with a preview of recipient, subject and message body. Skip the header and report blank addresses, duplicate recipients and rows already processed.</li>
+        <li>Review permissions and validate content with the engagement owner. Use only an authorised account and the permissions needed for the task.</li>
+        <li>Approve a small test to addresses you control. Read the execution log, check actual delivery and formatting, then decide whether the workflow is ready for a trigger. Protect against retries sending the same message again.</li>
+        <li>Check the quotas for the relevant service and account. <a href="https://developers.google.com/apps-script/guides/services/quotas">Google Apps Script quotas</a></li>
+      </ol>
+      <p><strong>Workshop message, adapted for practice:</strong> “Dear [Name], please send the sales register for [period] by [agreed date] so we can prepare the GSTR-1 filing.” The agreed collection date and the statutory filing due date should be tracked separately.</p>
+    </article>
+
+    <article class="lesson" id="m5-5">
+      <span class="lesson-no">05 · 5</span>
+      <h3>Extract fields from TDS challans</h3>
+      <p>The Claude demo used a sample challan and requested a browser tool with multiple PDF input, an editable results table, and Excel export. The batch displayed results for <strong>21 files</strong>. Some fields still needed attention, including the challan identifier. That is why the table was editable.</p>
+      <p>Use a masked or synthetic sample to define the financial year, payment nature, deposit amount, and identifiers to extract. Show the source filename beside each output row. Run the tool on known fixtures, flag ambiguous or missing fields, and compare amounts to the PDFs before exporting. A digitally generated PDF can expose text directly. A scanned image may require OCR and a separate accuracy check. The same workflow could be adapted for bills of entry or approved statements. Verify the exported file actually opens in the promised format and check any claimed offline operation with the network disconnected.</p>
+    </article>
+
+    <article class="lesson" id="m5-6">
+      <span class="lesson-no">05 · 6</span>
+      <h3>Redact a public PDF with Python</h3>
+      <p>The workshop used a public AURA syllabus as a test in Google Colab. The notebook accepted a PDF and comma-separated keywords such as “ICAI, student”, ran the redaction in cells, and saved a separate PDF. Use a public or synthetic practice file in a hosted environment and use the organisation’s approved workflow for confidential files.</p>
+      <ol>
+        <li>Search the document’s text for candidate matches and inspect what the process missed. Scanned pages, variations in spelling or case, and overlapping text may need a different method.</li>
+        <li>Apply redaction that removes the underlying content. Save a new copy and sanitise hidden material as appropriate.</li>
+        <li>Reopen the export and inspect it visually. Search and copy from the PDF, check metadata and attachments, and verify identifiers against the approved checklist.</li>
+      </ol>
+      <p>A keyword match is a starting point. It can miss a name split across lines, an identifier in an image, or data embedded elsewhere in the file. <a href="https://helpx.adobe.com/acrobat/desktop/protect-documents/redact-pdfs/redacting-sanitizing.html">Adobe PDF redaction guidance</a></p>
+    </article>
+
+    <article class="lesson" id="m5-7">
+      <span class="lesson-no">05 · 7</span>
+      <h3>Prototype a practice website</h3>
+      <p>The Lovable demonstration requested a site for a sole practitioner in Delhi working in GST and technology. It produced a preview with services, an about section, contact form and footer. The instructor opened the code and switched between desktop, tablet and phone views. A generated phone number was an example value.</p>
+      <p>Review every public claim, remove invented contact details, test where any submitted data goes, and check the applicable ICAI Code of Ethics before publishing. Treat a working-looking form as a prototype until you verify submission, storage and access. <a href="https://disc.icai.org/code-of-ethics/">ICAI Code of Ethics</a></p>
+    </article>
+
+    <section class="review-box" id="m5-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>What tests would you run before using a VBA macro that moves files?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Run an inventory and dry run against a test folder. Include a duplicate filename, an unsupported file type, and an existing destination. Compare expected paths and counts and verify recovery before applying changes.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>What should happen when the reminder job is run a second time?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Rows already processed should be skipped or require deliberate reapproval. Check the recipient list, approved content and execution log before any send.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q3</span><span>What does an editable extraction table tell you about the PDF result?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>It is an intermediate output. Check each missing or high-risk field against the source and reconcile the exported totals before using the dataset.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 5 navigation" class="module-pager">
+      <a href="#module-4"><span>Previous module</span><strong>Data analysis and dashboarding</strong></a>
+      <a href="#module-6"><span>Next module</span><strong>Presentations and CA study</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ MODULE 06 ══════════ -->
+  <section class="module" id="module-6">
+    <div class="module-head reveal">
+      <span class="module-no" aria-hidden="true">06</span>
+      <div class="module-titles">
+        <p class="module-badge">Module 06</p>
+        <h2>Presentations and CA study</h2>
+      </div>
+    </div>
+    <div class="module-intro"><p>Use AI to turn a checked brief into a presentation and to turn trusted study material into active recall. The review criteria change with the output. A presentation must communicate the right commitments and figures. A study aid must lead back to the right concept and source passage.</p></div>
+
+    <article class="lesson" id="m6-1">
+      <span class="lesson-no">06 · 1</span>
+      <h3>Build a client presentation in Gamma</h3>
+      <p>The workshop used a Word outline for an internal audit proposal on <strong>procure-to-pay (P2P)</strong>. Gamma offered starting from a prompt, pasting written text, or importing a file or URL. The demonstration pasted the scope, selected generation from notes or outline, chose minimal text and a light theme, then reviewed visuals and exported an editable presentation.</p>
+      <ol>
+        <li>Prepare a scope outline with purpose, deliverables, timing, responsibilities, exclusions and dependencies. Use a dummy or approved brief.</li>
+        <li>Generate a deck from the outline. Inspect slide order and text density. Revise images and speaker notes as needed.</li>
+        <li>Export to PowerPoint where offered and open the exported deck. Compare the scope and commitments with the source. Confirm the slides remain legible when shared or printed.</li>
+      </ol>
+      <p><strong>Example outline.</strong> For a manufacturing client, show a scope running from requisition and purchase order to goods receipt, invoice matching and payment. Then give the proposed procedures, exceptions reporting and agreed deliverables. Keep scope exclusions visible.</p>
+      <p>For a presentation on a public scheme such as <strong>Startup India</strong>, import the public programme page where supported. Validate eligibility, dates and claims against the current official text. Use an authorised account and review the access a third-party app requests.</p>
+    </article>
+
+    <article class="lesson" id="m6-2">
+      <span class="lesson-no">06 · 2</span>
+      <h3>Create diagrams and improve slide layouts</h3>
+      <ul>
+        <li><strong>Napkin AI:</strong> Paste a short text outline, such as a list of language-model categories. Generate visual options, choose a layout, review the labels, and export a PNG for a slide. A process or comparison graphic can make a better slide than a block of text.</li>
+        <li><strong>Gemini Canvas:</strong> The workshop expanded a rough P2P proposal with a custom prompt enhancer, reviewed the expanded prompt, and used Canvas to generate an infographic. Preview the output, describe a targeted edit or point to the area to change, and export to Slides or PDF where available. Check figures, wording and permissions in the exported version.</li>
+        <li><strong>PowerPoint Designer:</strong> Paste the checked content into a slide, open Designer where available, and choose a readable layout. Confirm that visual styling keeps the meaning and order of the content.</li>
+      </ul>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Turn this synthetic procure-to-pay internal audit brief into an executive proposal. Define the scope and exclusions, show the process from requisition to payment, and describe the procedures and deliverables. Use short slide titles and put detailed qualifications in speaker notes. Label any assumptions for approval.
+</code></pre></div>
+    </article>
+
+    <article class="lesson" id="m6-3">
+      <span class="lesson-no">06 · 3</span>
+      <h3>Study from a source-grounded notebook</h3>
+      <p>The instructor used ICAI’s chapter on materiality, risk assessment and internal control, then asked “What is materiality?” The NotebookLM response linked numbered citations to passages in the document. Follow a citation and confirm that the passage supports the precise answer. The citation is a way to audit the output.</p>
+      <p><strong>Study method.</strong> Read the chapter, ask a focused question, open the cited passage, then close the aid and answer from memory. For an audit-risk topic, distinguish the risk of an inappropriate opinion from a procedure for assessing or reducing risk. Check related concepts such as the control environment, the entity’s risk assessment process, control activities, information and communication, and monitoring.</p>
+      <div class="table-wrap"><table>
+        <thead><tr><th>Study output</th><th>How to use it</th></tr></thead>
+        <tbody>
+          <tr><td>Mind map</td><td>See how topics are organised. Expand audit risk into its concept, components, relationships and response. Compare the map with the chapter outline.</td></tr>
+          <tr><td>Flashcards</td><td>Retrieve a definition or distinction before revealing the answer. The demonstration yielded 69 cards from its chosen input. Review cards for ambiguous prompts and unsupported answers.</td></tr>
+          <tr><td>Audio overview</td><td>Review a chapter in a language you understand well. Where interactive mode is available, ask a focused follow-up such as how materiality affects a decision.</td></tr>
+          <tr><td>Illustrations and slides</td><td>Use the visuals to recall links between topics. Explain the concept in your own words and check the source wording when precision matters.</td></tr>
+          <tr><td>Quizzes and study guides</td><td>Try the questions before reading the explanation. One demonstration generated a 15-question quiz. Use answers and study guides to locate gaps for a second pass.</td></tr>
+        </tbody>
+      </table></div>
+      <p>Use the applicable edition for your exam. Generative outputs may organise the same chapter differently. Track what you can explain and apply on your own.</p>
+    </article>
+
+    <article class="lesson" id="m6-4">
+      <span class="lesson-no">06 · 4</span>
+      <h3>Create a voice mock examiner</h3>
+      <p>The workshop configured a Custom GPT with institute material, disabled web access for the exercise, and asked it to work as an examiner. In Voice Mode the student asked for multiple-choice questions on auditing and had to clarify that the questions should arrive <strong>one at a time</strong>. Set that rule in the instructions and have the assistant wait for your answer before explaining it. Ask it to cite the underlying passage so you can check its marking.</p>
+      <div class="code-container"><div class="code-header"><span>Practice prompt</span><button class="btn-copy" type="button">Copy</button></div><pre><code>Act as a CA Final Audit practice examiner. Use the supplied ICAI material for the applicable attempt. Ask one multiple-choice question at a time and wait for my answer. Then explain why each option is right or wrong, name the supporting chapter or passage, and ask one follow-up that tests the same concept in a different situation.
+</code></pre></div>
+    </article>
+
+    <article class="lesson" id="m6-5">
+      <span class="lesson-no">06 · 5</span>
+      <h3>Use RTPs to plan revision</h3>
+      <p>Load the last three applicable Revision Test Papers (RTPs) into one notebook. Ask which topics recur, what the question required, and how the suggested answer addresses it. Tag the attempt and the tested skill, then attempt a related question without the answer open. A three-paper sample can guide practice priorities. Use the syllabus and applicable material to keep coverage broad.</p>
+    </article>
+
+    <section class="review-box" id="m6-practice">
+      <h3>Check your understanding</h3>
+      <details class="qa-item"><summary><span class="qa-no">Q1</span><span>A mind map and a cited answer disagree about a definition. What do you check?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Read the cited passage and related paragraphs in the applicable ICAI edition. Rewrite the definition in your own words and amend the mind map if it lost a qualification.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q2</span><span>What should you check before sending an AI-generated audit proposal?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Compare the scope, exclusions, deadlines, deliverables, fees if included, and commitments with the approved brief. Inspect the export itself and confirm how it can be shared.</p></div></details>
+      <details class="qa-item"><summary><span class="qa-no">Q3</span><span>How would you turn three RTPs into an active revision session?</span><span class="qa-sign" aria-hidden="true">+</span></summary><div class="qa-answer"><p>Identify a recurring topic and the action demanded by each question, then attempt a fresh question. Check your treatment against the suggested answer and revisit the underlying principle.</p></div></details>
+    </section>
+
+    <nav aria-label="Module 6 navigation" class="module-pager">
+      <a href="#module-5"><span>Previous module</span><strong>Vibe coding and productivity</strong></a>
+      <a href="#tool-quick-ref"><span>Continue to</span><strong>Tool quick reference</strong></a>
+    </nav>
+  </section>
+
+  <!-- ══════════ TOOL QUICK REFERENCE ══════════ -->
+  <section class="panel reveal" id="tool-quick-ref">
+    <div class="panel-head">
+      <span class="panel-kicker">07 — Reference</span>
+      <h2>Tool quick reference</h2>
+    </div>
+    <p>Pick the smallest workflow that produces an output you can verify. The tools below illustrate the course methods. Check the features and permissions available in the version you use.</p>
+    <div class="table-wrap"><table>
+      <thead><tr><th>If you need to…</th><th>Start with…</th><th>Review before reuse</th></tr></thead>
+      <tbody>
+        <tr><td>Answer questions from a bounded set of documents</td><td>Custom GPT with approved files, Gemini Gem, or another document-grounded assistant</td><td>Scope, document versions, exact citations and a deliberately out-of-scope question.</td></tr>
+        <tr><td>Edit a report section by section</td><td>ChatGPT Canvas or an equivalent editing workspace</td><td>Compare revisions with the original facts and review the export.</td></tr>
+        <tr><td>Draft accounting policies or a statement layout</td><td>Claude or another structured drafting tool</td><td>Reporting framework, reconciliations, comparatives and note references.</td></tr>
+        <tr><td>Gather financial research</td><td>A source-linked research tool such as Perplexity</td><td>Open the links, check the dates and units, and recreate a key result.</td></tr>
+        <tr><td>Reconcile a workbook or make charts</td><td>ChatGPT data analysis, Excel, or Python</td><td>Row counts, formula definitions, exceptions and totals.</td></tr>
+        <tr><td>Display a checked forecast or turn a CSV into a dashboard</td><td>An HTML page with embedded data or a verified local CSV parser</td><td>View filters, scale, dependency and data-flow checks.</td></tr>
+        <tr><td>Set up reminders from a verified schedule</td><td>An <code>.ics</code> export and a test calendar</td><td>Event count, dates, time zone and notifications.</td></tr>
+        <tr><td>Navigate workbooks or list files</td><td>VBA on a test workbook</td><td>Occupied cells, skipped files, duplicate names and repeat runs.</td></tr>
+        <tr><td>Prepare repeatable email reminders</td><td>Google Sheets and Apps Script</td><td>Test recipients, permissions, approvals, duplicate protection and logs.</td></tr>
+        <tr><td>Process PDFs in batches</td><td>A local extraction tool, or Python in an approved environment</td><td>Match values to source files. Test scanned inputs and missing fields.</td></tr>
+        <tr><td>Turn a brief into a slide deck</td><td>Gamma, Gemini Canvas, or PowerPoint Designer</td><td>Scope, figures, legibility and export.</td></tr>
+        <tr><td>Create diagrams from structured text</td><td>Napkin or an equivalent diagram tool</td><td>Check labels, relationships and privacy before sharing.</td></tr>
+        <tr><td>Practise from ICAI study material</td><td>NotebookLM or a configured mock examiner</td><td>Source passages, answer reasoning, syllabus applicability and independent recall.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <!-- ══════════ GLOSSARY ══════════ -->
+  <section class="panel glossary-section reveal" id="master-glossary">
+    <div class="panel-head">
+      <span class="panel-kicker">08 — Terms</span>
+      <h2>Glossary</h2>
+    </div>
+    <div class="table-wrap"><table>
+      <thead><tr><th>Term</th><th>Meaning in this guide</th></tr></thead>
+      <tbody>
+        <tr><td>AS and Ind AS</td><td>Accounting Standards and Indian Accounting Standards. Determine which framework applies to the entity and period.</td></tr>
+        <tr><td>Canvas / Artifact</td><td>An editable or previewable workspace for a model’s draft. The available export formats depend on the tool.</td></tr>
+        <tr><td>GIGO</td><td>“Garbage in, garbage out.” Incomplete, mislabeled or poor-quality inputs can make a polished answer unreliable.</td></tr>
+        <tr><td>GSTR-1, GSTR-2B and GSTR-3B</td><td>Outward supply reporting, an auto-drafted input tax credit statement, and a summary GST return. Reconciliation compares records that have different reporting roles.</td></tr>
+        <tr><td>Hallucination</td><td>A plausible but unsupported or incorrect model output, such as an invented statute or case.</td></tr>
+        <tr><td>HTML and ICS</td><td>HTML is the markup used by a browser to display this guide. An <code>.ics</code> file exchanges calendar events.</td></tr>
+        <tr><td>ITC and RCM</td><td>Input tax credit and reverse charge mechanism. Review the conditions and timing separately.</td></tr>
+        <tr><td>LLM</td><td>Large language model. It generates language from learned patterns and the material made available in the interaction.</td></tr>
+        <tr><td>MRL and EOM</td><td>Management representation letter and Emphasis of Matter. They serve different roles in audit evidence and reporting.</td></tr>
+        <tr><td>NRV</td><td>Net realisable value. For inventory, it generally reflects expected selling price less estimated completion and selling costs under the applicable standard.</td></tr>
+        <tr><td>OCR</td><td>Optical character recognition. It converts text in an image into text a program can search or extract.</td></tr>
+        <tr><td>RAG</td><td>Retrieval-augmented generation. A system retrieves selected passages from a collection to inform an answer.</td></tr>
+        <tr><td>RTP</td><td>Revision Test Paper for an ICAI examination attempt. Use the applicable edition and compare your work with the suggested answer.</td></tr>
+        <tr><td>STT and TDS</td><td>Securities transaction tax and tax deducted at source. They serve different purposes in transaction and tax records.</td></tr>
+        <tr><td>VBA and Apps Script</td><td>Visual Basic for Applications automates Office tasks. Google Apps Script automates parts of Google Workspace. Both execute with the access granted to them.</td></tr>
+      </tbody>
+    </table></div>
+  </section>
+
+  <footer>
+    <p>ICAI AURA Study Guide · Notes by Kartik</p>
+    <p>Original workshop by the ICAI Board of Studies · <a href="https://github.com/KPadol/icai-aura-notes" target="_blank" rel="noopener noreferrer">GitHub &amp; Resources</a></p>
+  </footer>
+
+</main>
+</div>
+
+<script src="assets/js/app.js" defer></script>
+</body>
+</html>
