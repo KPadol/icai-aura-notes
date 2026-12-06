@@ -1,0 +1,13 @@
+employee_id,name,title,department,business_unit,gender,age,hire_date,annual_salary_inr,bonus_pct
+E01,Aarav Mehta,Senior Associate,Accounting,Corporate Reporting,Male,27,2022-04-01,600000,10
+E02,Diya Nair,Audit Executive,Accounting,Statutory Audit,Female,25,2023-06-15,480000,5
+E03,Rohan Kulkarni,Operations Lead,Operations,Client Delivery,Male,31,2020-01-10,700000,8
+E04,Sneha Verma,Process Analyst,Operations,Client Delivery,Female,24,2024-02-01,500000,0
+E05,Kabir Sharma,Tax Consultant,Taxation,Direct Tax,Male,29,2021-07-12,840000,12
+E06,Ananya Iyer,GST Associate,Taxation,Indirect Tax,Female,26,2022-11-01,620000,7.5
+E07,Vikram Rao,Trainee Analyst,Taxation,Indirect Tax,Prefer not to say,22,2025-01-15,360000,
+E08,Meera Joshi,Manager,Advisory,Risk & Controls,Female,33,2019-03-18,1200000,15
+E09,Arjun Kapoor,Associate,Advisory,Risk & Controls,Male,28,2021-09-01,750000,10
+E10,Priya Menon,Junior Accountant,Accounting,Corporate Reporting,Female,23,2024-08-05,420000,0
+E11,Siddharth Jain,Operations Coordinator,Operations,Shared Services,Male,30,2020-10-19,560000,6
+E12,Neha Deshmukh,Assistant Manager,Accounting,Statutory Audit,Female,30,2020-05-11,900000,

@@ -1,0 +1,60 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ICAI AURA Study Guide//Sample Compliance Calendar//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-CALNAME:Sample CA Compliance Practice (Verify Dates)
+X-WR-TIMEZONE:Asia/Kolkata
+BEGIN:VEVENT
+UID:sample-tds-deposit-2026-04@icai-aura-notes.example
+DTSTAMP:20260401T033000Z
+DTSTART;VALUE=DATE:20260407
+DTEND;VALUE=DATE:20260408
+SUMMARY:[SAMPLE] TDS/TCS Monthly Deposit Due Date Check
+DESCRIPTION:Verify statutory due date and any CBDT extension before relying on this reminder.
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:Sample compliance reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-gstr1-2026-04@icai-aura-notes.example
+DTSTAMP:20260401T033000Z
+DTSTART;VALUE=DATE:20260411
+DTEND;VALUE=DATE:20260412
+SUMMARY:[SAMPLE] GSTR-1 Monthly Return Filing Check
+DESCRIPTION:Reconcile outward supplies register prior to filing. Always confirm CBIC notifications.
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:Sample compliance reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-pf-esi-2026-04@icai-aura-notes.example
+DTSTAMP:20260401T033000Z
+DTSTART;VALUE=DATE:20260415
+DTEND;VALUE=DATE:20260416
+SUMMARY:[SAMPLE] EPF / ESI Monthly Contribution Check
+DESCRIPTION:Practice calendar test event. Confirm applicability and portal due dates independently.
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:Sample compliance reminder
+END:VALARM
+END:VEVENT
+BEGIN:VEVENT
+UID:sample-gstr3b-2026-04@icai-aura-notes.example
+DTSTAMP:20260401T033000Z
+DTSTART;VALUE=DATE:20260420
+DTEND;VALUE=DATE:20260421
+SUMMARY:[SAMPLE] GSTR-3B Monthly Summary Return Check
+DESCRIPTION:Verify Books vs GSTR-2B ITC reconciliation before offset. Confirm QRMP vs monthly due dates.
+BEGIN:VALARM
+TRIGGER:-PT15H
+ACTION:DISPLAY
+DESCRIPTION:Sample compliance reminder
+END:VALARM
+END:VEVENT
+END:VCALENDAR

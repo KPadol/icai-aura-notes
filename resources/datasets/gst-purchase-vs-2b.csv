@@ -1,0 +1,9 @@
+doc_ref,supplier_name,supplier_gstin_masked,invoice_date,return_period,supply_description,taxable_value_inr,igst_inr,cgst_inr,sgst_inr,in_purchase_register,in_gstr_2b,rcm_applicable,rcm_paid_in_cash,notes
+INV-2026-001,Alpha Office Supplies (Synthetic),27AAAXX0001A1Z5,2026-01-05,2026-01,Printer stationery and audit binders,40000,0,3600,3600,YES,YES,NO,N/A,Matched clean entry
+INV-2026-002,Metro Motors Pvt Ltd (Synthetic),27AAAXX0002B1Z3,2026-01-08,2026-01,Passenger motor car for director commute,1200000,0,168000,168000,YES,YES,NO,N/A,Check Sec 17(5)(a) restriction
+INV-2026-003,Spice Courtyard Catering (Synthetic),27AAAXX0003C1Z1,2026-01-12,2026-01,Team lunch and client refreshments,25000,0,625,625,YES,YES,NO,N/A,Check Sec 17(5)(b)(i) restriction
+INV-2026-004,Chambers & Co Advocates (Synthetic),27AAAXX0004D1Z9,2026-01-15,2026-01,Legal representation fees,150000,0,13500,13500,YES,NO,YES,NO,RCM legal service - check cash payment before credit
+INV-2026-005,CloudStack Tech LLP (Synthetic),29AAAXX0005E1Z7,2026-01-19,2026-01,Annual accounting software subscription,60000,10800,0,0,YES,NO,NO,N/A,Supplier did not file GSTR-1 in Jan; appeared in Feb 2B
+INV-2026-006,CloudStack Tech LLP (Synthetic),29AAAXX0005E1Z7,2026-01-19,2026-02,Annual accounting software subscription,60000,10800,0,0,NO,YES,NO,N/A,Timing difference from Jan invoice reported in Feb
+INV-2026-007,Horizon Logistics (Synthetic),27AAAXX0006F1Z5,2026-01-24,2026-01,Courier and document dispatch,18000,0,1620,1620,YES,NO,NO,N/A,Missing in GSTR-2B - vendor follow-up required
+INV-2026-008,Apex IT Peripherals (Synthetic),27AAAXX0007G1Z3,2026-01-28,2026-01,Laptops for audit articleship team,200000,0,18000,18000,YES,YES,NO,N/A,Eligible business capital goods subject to Sec 16 checks
