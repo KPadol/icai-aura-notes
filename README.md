@@ -19,6 +19,10 @@
   <img alt="Modules" src="https://img.shields.io/badge/Modules-06%20%C2%B7%2033%20Lessons-74797B">
 </p>
 
+<p align="center">
+  <img src="assets/social-preview.png" alt="ICAI AURA Study Guide overview" width="720" />
+</p>
+
 ---
 
 ## Why This Project Exists
