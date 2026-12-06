@@ -12,6 +12,7 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ### Changed
 - Moved the ICAI educational attribution disclaimer out of `LICENSE` into `NOTICE` so `LICENSE` contains canonical MIT text.
+- Embedded `assets/social-preview.png` as the hero overview banner in `README.md`.
 
 ## [0.1.0] - 2026-12-06
 
