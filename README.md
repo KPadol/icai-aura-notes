@@ -73,6 +73,7 @@ icai-aura-notes/
 ├── index.html                        # Semantic HTML5 guide + SEO/OpenGraph metadata
 ├── assets/
 │   ├── logo.svg                      # Minimalist editorial project mark
+│   ├── social-preview.png            # 1280×640 OpenGraph & GitHub social preview card
 │   ├── css/
 │   │   └── styles.css                # Editorial typography, ledger tables, responsive & print styles
 │   └── js/
@@ -95,6 +96,8 @@ icai-aura-notes/
 ├── LICENSE
 ├── SECURITY.md
 ├── SUPPORT.md
+├── robots.txt
+├── sitemap.xml
 └── README.md
 ```
 

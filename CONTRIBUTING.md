@@ -30,6 +30,14 @@ Thank you for helping make these notes and practice tools clearer and more accur
 2. Follow **Conventional Commits** (`feat:`, `fix:`, `docs:`, `chore:`, `refactor:`, `test:`) and **Semantic Versioning** (`SemVer`).
 3. Open a Pull Request using `.github/PULL_REQUEST_TEMPLATE.md` and ensure the `CI` workflow passes before requesting review.
 
+### Issue Labels
+
+- `bug` — broken link, layout issue, or script bug
+- `documentation` — statutory/syllabus update, typo, or guide clarity
+- `enhancement` — new synthetic dataset, resource, or UI improvement
+- `good first issue` / `help wanted` — beginner-friendly contributions
+- `needs-triage` — newly opened issue awaiting maintainer review
+
 ## Code of Conduct & Support
 
 Participation is governed by our [Code of Conduct](./CODE_OF_CONDUCT.md). For general questions or study ideas, see [SUPPORT.md](./SUPPORT.md).

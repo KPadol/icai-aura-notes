@@ -21,5 +21,9 @@ build/
 .env.*
 !.env.example
 
-# Local Vault Metadata (kept out of public repo)
+# Local Vault & Agent Metadata (kept out of public repo)
 PROJECT_BRAIN.md
+CLAUDE.md
+AGENTS.md
+.scratchpad*
+*.local.*
