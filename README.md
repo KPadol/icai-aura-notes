@@ -1,6 +1,6 @@
 # ICAI AURA Study Guide
 
-Independent, verification-first AI study notes for Chartered Accountancy students, based on the **ICAI Board of Studies (BoS) AURA Workshop** — authored by **Kartik**.
+Independent, verification-first AI study notes for Chartered Accountancy students, based on the **[ICAI Board of Studies (BoS) AURA Workshop](https://learning.icai.org/committee/bos/workshop/online/)** — authored by **Kartik**.
 
 **[Read the Live Study Guide → icai-aura-notes.pages.dev](https://icai-aura-notes.pages.dev/)**
 
@@ -99,7 +99,7 @@ Deployed automatically to **Cloudflare Pages** directly from the `main` branch:
 
 ## Disclaimer & Attribution
 
-- These are **independent student study notes** prepared by **Kartik** for educational revision, based on topics covered in the **ICAI Board of Studies (BoS) AURA** workshop.
+- These are **independent student study notes** prepared by **Kartik** for educational revision, based on topics covered in the **[ICAI Board of Studies (BoS) AURA Workshop](https://learning.icai.org/committee/bos/workshop/online/)**.
 - This repository is **not** an official publication of the Institute of Chartered Accountants of India (ICAI), nor does it provide legal, tax, or audit advice.
 - Always verify statutory provisions (Income-tax Act, GST laws, Accounting Standards / Ind AS, Standards on Auditing, and ICAI Code of Ethics) against the latest official ICAI editions and government notifications applicable to your exam attempt or engagement.
 
