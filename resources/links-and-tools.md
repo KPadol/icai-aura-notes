@@ -9,11 +9,10 @@ A clean reference of official ICAI portals, AI workspaces, open datasets, and te
 | Resource | Link | Why It Matters |
 | :--- | :--- | :--- |
 | **ICAI BoS Online Workshop (AURA)** | [learning.icai.org/committee/bos/workshop/online/](https://learning.icai.org/committee/bos/workshop/online/) | Official ICAI Board of Studies workshop portal |
-| **ICAI CA GPT** | [cagpt.icai.org](https://cagpt.icai.org/) | Institute-aligned RAG assistant grounded in ICAI literature |
+| **ICAI CA GPT** | [ai.icai.org/cagpt](https://ai.icai.org/cagpt/) | Institute-aligned RAG assistant grounded in ICAI literature |
 | **ICAI Auditing & Assurance Standards** | [icai.org/resources.shtml](https://www.icai.org/resources.shtml) | Official text of SAs (e.g., SA 580, SA 705, SA 706) |
 | **ICAI Non-Corporate Entities Format** | [icai.org/post/23950](https://www.icai.org/post/23950) | Guidance Note on Financial Statements of Non-Corporate Entities |
 | **ICAI Code of Ethics** | [disc.icai.org/code-of-ethics/](https://disc.icai.org/code-of-ethics/) | Confidentiality obligations & website guidelines for CAs |
-| **Income Tax Department — Section 111A** | [incometaxindia.gov.in](https://wmstatic-prd.incometaxindia.gov.in/web/guest/w/section-111a-21) | Official statutory text to verify special capital-gains tax rates |
 
 ---
 

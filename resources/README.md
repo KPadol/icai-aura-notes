@@ -26,7 +26,7 @@ Companion guides, curated official links, synthetic practice datasets, and start
 ## 1. How to Use the Guides & Links
 
 ### [`links-and-tools.md`](links-and-tools.md)
-1. Open [links-and-tools.md](links-and-tools.md) whenever you need verified URLs for **ICAI CA GPT**, the **ICAI BoS Workshop**, **Income Tax Section 111A**, **Schedule III / Non-Corporate Entities**, **NotebookLM**, **Google Colab**, or **Kaggle / data.gov.in**.
+1. Open [links-and-tools.md](links-and-tools.md) whenever you need verified URLs for **ICAI CA GPT**, the **ICAI BoS Workshop**, **Auditing Standards / Schedule III**, **NotebookLM**, **Google Colab**, or **Kaggle / data.gov.in**.
 2. Bookmark the statutory links separately so you always cross-check AI answers against official primary sources.
 
 ### [`guides/ca-prompt-pack.md`](guides/ca-prompt-pack.md)
@@ -50,7 +50,7 @@ Companion guides, curated official links, synthetic practice datasets, and start
 
 ### [`datasets/employee-bonus-sample.csv`](datasets/employee-bonus-sample.csv) *(Module 04 · 4.2)*
 1. Download or open the CSV in **Excel**, **Python (pandas)**, or an AI data-analysis chat.
-2. Prompt your AI assistant using the **Payroll Data Analysis** prompt from [ca-prompt-pack.md](guides/ca-prompt-pack.md#5-payroll--ledger-data-analysis--reconciliation-module-04--42).
+2. Prompt your AI assistant using Section 5 (*Payroll / Ledger Data Analysis*) in [ca-prompt-pack.md](guides/ca-prompt-pack.md).
 3. **Verify your result against these known ground-truth checks:**
    - **Row count:** `12` employees (`79,30,000` INR total annual salary).
    - **Bonus trap #1 (Scaling):** `bonus_pct = 10` means `10%` (`0.10`), not `10×` salary. Total bonus across valid rows = **`₹5,75,900`**.
@@ -58,7 +58,7 @@ Companion guides, curated official links, synthetic practice datasets, and start
    - **Diversity denominator check:** Includes `Male`, `Female`, and `Prefer not to say` (`E07`)—grouped gender counts must sum to `12`.
 
 ### [`datasets/gst-purchase-vs-2b.csv`](datasets/gst-purchase-vs-2b.csv) *(Module 03 · 3.3)*
-1. Upload the CSV (or paste its rows) into ChatGPT/Claude along with the **GST ITC Reconciliation** prompt from [ca-prompt-pack.md](guides/ca-prompt-pack.md#2-gst-input-tax-credit-itc-reconciliation-module-03--33).
+1. Upload the CSV (or paste its rows) into ChatGPT/Claude along with Section 2 (*GST ITC Reconciliation*) in [ca-prompt-pack.md](guides/ca-prompt-pack.md).
 2. Check whether your output correctly separates:
    - **Matched & eligible:** `INV-2026-001`, `INV-2026-008`
    - **Blocked credit u/s 17(5):** `INV-2026-002` (motor car u/s 17(5)(a)) and `INV-2026-003` (catering/food u/s 17(5)(b)(i))

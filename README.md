@@ -48,7 +48,7 @@ AI workshops move fast across dozens of tools—from Custom GPTs and NotebookLM 
 
 Explore the [`resources/`](resources/README.md) directory for ready-to-use practice files and starter scripts (100% synthetic data—no course media or real client data):
 
-- **Curated Links & Tools:** [`resources/links-and-tools.md`](resources/links-and-tools.md) — Official ICAI portals (`learning.icai.org`, `cagpt.icai.org`, SAs, Code of Ethics), AI platforms, and public dataset sources.
+- **Curated Links & Tools:** [`resources/links-and-tools.md`](resources/links-and-tools.md) — Official ICAI portals (`learning.icai.org`, `ai.icai.org`, SAs, Code of Ethics), AI platforms, and public dataset sources.
 - **Playbooks & Checklists:** [`ca-prompt-pack.md`](resources/guides/ca-prompt-pack.md), [`ai-verification-checklist.md`](resources/guides/ai-verification-checklist.md), and [`notebooklm-rtp-playbook.md`](resources/guides/notebooklm-rtp-playbook.md).
 - **Synthetic Practice Datasets:** [`employee-bonus-sample.csv`](resources/datasets/employee-bonus-sample.csv), [`gst-purchase-vs-2b.csv`](resources/datasets/gst-purchase-vs-2b.csv), and [`compliance-sample.ics`](resources/datasets/compliance-sample.ics).
 - **Starter Automations:** [`workbook-index-builder.bas`](resources/automations/workbook-index-builder.bas) (Excel VBA), [`gstr1-reminder.gs`](resources/automations/gstr1-reminder.gs) (Google Apps Script), and [`pdf_redactor.py`](resources/automations/pdf_redactor.py) (PyMuPDF).
