@@ -1,13 +1,12 @@
-# ICAI AURA Study Guide — Artificial Intelligence for CA Students
+# ICAI AURA Study Guide
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-14503C.svg)](LICENSE)
-[![Live Guide](https://img.shields.io/badge/Live%20Site-icai--aura--notes.pages.dev-14503C)](https://icai-aura-notes.pages.dev/)
-[![Modules](https://img.shields.io/badge/Modules-06%20(%2033%20Lessons%20)-3B4144)](#course-syllabus-overview)
-[![Stack](https://img.shields.io/badge/Stack-HTML%20%E2%80%A2%20CSS%20%E2%80%A2%20Vanilla%20JS-74797B)](#repository-structure)
+Independent, verification-first AI study notes for Chartered Accountancy students, based on the **ICAI Board of Studies (BoS) AURA Workshop** — authored by **Kartik**.
 
-> **Independent, structured study notes by Kartik**, distilled from the **ICAI Board of Studies (BoS) AURA Workshop** on practical Artificial Intelligence workflows for Chartered Accountancy students and practitioners.
->
-> **Live Guide:** [https://icai-aura-notes.pages.dev](https://icai-aura-notes.pages.dev)
+**[Read the Live Study Guide → icai-aura-notes.pages.dev](https://icai-aura-notes.pages.dev/)**
+
+[![Live Site](https://img.shields.io/badge/Live%20Site-icai--aura--notes.pages.dev-14503C)](https://icai-aura-notes.pages.dev/)
+[![License: MIT](https://img.shields.io/badge/License-MIT-3B4144.svg)](LICENSE)
+[![Modules](https://img.shields.io/badge/Modules-06%20%C2%B7%2033%20Lessons-74797B)](#course-syllabus-overview)
 
 ---
 

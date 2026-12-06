@@ -80,6 +80,17 @@ strong { font-weight: 600; }
   font: 500 .66rem/1 var(--mono); letter-spacing: .1em; color: var(--accent);
   font-variant-numeric: tabular-nums;
 }
+.runhead-divider { flex: 0 0 auto; width: 1px; height: .85rem; background: var(--line-strong); }
+.runhead-repo {
+  flex: 0 0 auto; display: inline-flex; align-items: center; gap: .38rem;
+  font: 500 .66rem/1 var(--mono); letter-spacing: .12em; text-transform: uppercase;
+  color: var(--muted); text-decoration: none;
+  padding: .25rem .4rem; margin-inline-end: -.2rem;
+  transition: color .15s ease;
+}
+.runhead-repo:hover { color: var(--accent); }
+.runhead-repo svg { flex: 0 0 auto; opacity: .85; transition: opacity .15s ease; }
+.runhead-repo:hover svg { opacity: 1; }
 .runhead-track {
   position: absolute; left: 0; right: 0; bottom: -1px; height: 2px; background: transparent;
 }
