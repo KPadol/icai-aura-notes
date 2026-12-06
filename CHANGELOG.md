@@ -10,6 +10,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ### Added
 - Repository polish (`v2.1.0` standards): `.editorconfig`, `.gitattributes`, CI validation workflow, Dependabot config, `CODEOWNERS`, `SUPPORT.md`, YAML issue forms, editorial `assets/logo.svg`, `assets/social-preview.png` (1280×640 OpenGraph card), `robots.txt`, and `sitemap.xml`.
 
+### Changed
+- Moved the ICAI educational attribution disclaimer out of `LICENSE` into `NOTICE` so `LICENSE` contains canonical MIT text.
+
 ## [0.1.0] - 2026-12-06
 
 ### Added

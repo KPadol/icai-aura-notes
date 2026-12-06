@@ -94,6 +94,7 @@ icai-aura-notes/
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
+├── NOTICE
 ├── SECURITY.md
 ├── SUPPORT.md
 ├── robots.txt
