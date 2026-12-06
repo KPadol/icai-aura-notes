@@ -1,0 +1,23 @@
+name: Feature or resource request
+description: Propose a new synthetic dataset, prompt template, or UI enhancement for CA students
+labels: ["enhancement", "needs-triage"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem statement
+      description: What CA student workflow or study need does this solve?
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed solution or resource
+      description: Describe the enhancement, dataset, or starter script (synthetic data only).
+    validations:
+      required: true
+  - type: textarea
+    id: alternatives
+    attributes:
+      label: Alternatives considered
+      description: Any workarounds or existing resources considered.

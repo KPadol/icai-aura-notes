@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Questions & study discussions
+    url: https://github.com/KPadol/icai-aura-notes/discussions
+    about: Ask study questions or share workflow ideas here instead of opening an issue.
+  - name: Security or private-data report
+    url: https://github.com/KPadol/icai-aura-notes/security/policy
+    about: Please report security issues or accidental private-data exposure privately.

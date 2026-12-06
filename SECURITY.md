@@ -1,15 +1,23 @@
 # Security Policy
 
-## Scope
+## Scope & Supported Versions
 
-This project is a static client-side study guide (`HTML`, `CSS`, `JavaScript`) with no backend server, user authentication, or database.
+This project is a static client-side study guide (`HTML`, `CSS`, `JavaScript`) plus companion educational `resources/`, with no backend server, user authentication, or database.
 
-## Reporting an Issue or Vulnerability
+| Version | Supported |
+| :--- | :--- |
+| `main` (latest) | Yes |
+| Older snapshots | No |
+
+## Reporting a Vulnerability or Sensitive Data Issue
 
 If you discover:
-- Accidental exposure of sensitive/non-synthetic personal or client data
-- A security concern (e.g., unsafe external link, XSS vector, or malicious dependency)
+- Accidental exposure of sensitive or non-synthetic personal/client data
+- A security concern (e.g., unsafe external link, XSS vector, or script safety issue)
 
-Please **do not** disclose sensitive details in a public GitHub Issue if it involves private data exposure. Instead, contact the maintainer (`@KPadol`) privately via GitHub security advisories (if enabled on the repository under **Security → Advisories → Report a vulnerability**).
+**Please do not open a public GitHub Issue.** Instead, report it privately via GitHub's **Private Vulnerability Reporting** (**Security → Advisories → Report a vulnerability** on [KPadol/icai-aura-notes](https://github.com/KPadol/icai-aura-notes/security)) or contact `@KPadol` directly.
 
-For non-sensitive bugs (broken links, layout glitches, JavaScript errors), please open a standard Bug Report issue.
+- **Response target:** We aim to acknowledge private reports within **3 business days**.
+- **Disclosure:** Once resolved, we will coordinate a fix commit and release note before public disclosure.
+
+For non-sensitive bugs (broken links, layout glitches, JavaScript errors), please open a [Bug Report](https://github.com/KPadol/icai-aura-notes/issues/new?template=bug_report.yml).

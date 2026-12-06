@@ -1,12 +1,23 @@
-# ICAI AURA Study Guide
+<p align="center">
+  <img src="assets/logo.svg" width="84" alt="ICAI AURA Study Guide Logo" />
+</p>
 
-Independent, verification-first AI study notes for Chartered Accountancy students, based on the **[ICAI Board of Studies (BoS) AURA Workshop](https://learning.icai.org/committee/bos/workshop/online/)** — authored by **Kartik**.
+<h1 align="center">ICAI AURA Study Guide</h1>
 
-**[Read the Live Study Guide → icai-aura-notes.pages.dev](https://icai-aura-notes.pages.dev/)**
+<p align="center">
+  Independent, verification-first AI study notes and synthetic practice kit for Chartered Accountancy students, based on the <a href="https://learning.icai.org/committee/bos/workshop/online/">ICAI Board of Studies (BoS) AURA Workshop</a> — authored by <strong>Kartik</strong>.
+</p>
 
-[![Live Site](https://img.shields.io/badge/Live%20Site-icai--aura--notes.pages.dev-14503C)](https://icai-aura-notes.pages.dev/)
-[![License: MIT](https://img.shields.io/badge/License-MIT-3B4144.svg)](LICENSE)
-[![Modules](https://img.shields.io/badge/Modules-06%20%C2%B7%2033%20Lessons-74797B)](#course-syllabus-overview)
+<p align="center">
+  <a href="https://icai-aura-notes.pages.dev/"><strong>Read the Live Study Guide → icai-aura-notes.pages.dev</strong></a>
+</p>
+
+<p align="center">
+  <a href="https://icai-aura-notes.pages.dev/"><img alt="Live Site" src="https://img.shields.io/badge/Live%20Site-icai--aura--notes.pages.dev-14503C"></a>
+  <a href="https://github.com/KPadol/icai-aura-notes/actions/workflows/ci.yml"><img alt="CI" src="https://github.com/KPadol/icai-aura-notes/actions/workflows/ci.yml/badge.svg"></a>
+  <a href="./LICENSE"><img alt="License: MIT" src="https://img.shields.io/badge/License-MIT-3B4144.svg"></a>
+  <img alt="Modules" src="https://img.shields.io/badge/Modules-06%20%C2%B7%2033%20Lessons-74797B">
+</p>
 
 ---
 
@@ -16,15 +27,15 @@ AI workshops move fast across dozens of tools—from Custom GPTs and NotebookLM 
 
 - **Verification before trust:** Every workflow emphasizes reconciling totals, checking statutory applicability (AS / Ind AS, Income-tax Act, GST), inspecting citations, and maintaining human sign-off.
 - **Zero-dependency static web architecture:** Clean semantic HTML, editorial CSS tokens, and progressive-enhancement vanilla JS—fast on mobile data, works offline once loaded, and prints cleanly to PDF.
-- **Active recall built in:** Copyable CA-specific practice prompts, worked examples (with Indian numbering `₹6,00,000`), and expandable practice questions at the end of every module.
+- **Hands-on synthetic practice kit:** Includes dummy payroll & GST datasets, copyable CA prompts, and starter automations in [`resources/`](./resources/README.md) so students can test safely without touching real client data.
 
 ---
 
 ## Key Features
 
-- **6 Structured Modules · 33 Lessons · 6 Practice Sets** plus a **Tool Quick Reference** and **CA/AI Glossary**.
+- **6 Structured Modules · 33 Lessons · 6 Practice Sets** plus a **Tool Quick Reference**, **Glossary**, and **Companion Kit**.
 - **Instant Index Filter (`#tocSearch`)**: Live keyword filtering across every module and lesson body.
-- **Scroll-Spy Running Header**: Tracks the active section (`1.3 · Build a prompt from four parts`) and reading percentage.
+- **Scroll-Spy Running Header**: Tracks the active section (`1.3 · Build a prompt from four parts`), reading percentage, and minimalist GitHub link.
 - **One-Click Prompt Copy**: Copy synthetic, review-ready CA prompts for GST ITC reconciliation, audit memos, VBA workbooks, and mock oral examiners.
 - **Print-to-PDF Ready**: Dedicated `@media print` stylesheet automatically expands all Q&A answers and strips navigation chrome for clean paper study copies.
 - **Accessible & Responsive**: Keyboard skip links, `aria-current` location tracking, `prefers-reduced-motion` support, and collapsible mobile TOC drawer.
@@ -46,12 +57,12 @@ AI workshops move fast across dozens of tools—from Custom GPTs and NotebookLM 
 
 ## Student Resources Pack (`resources/`)
 
-Explore the [`resources/`](resources/README.md) directory for ready-to-use practice files and starter scripts (100% synthetic data—no course media or real client data):
+Explore the [`resources/`](./resources/README.md) directory for step-by-step walkthroughs, practice files, and starter scripts (100% synthetic data—no course media or real client data):
 
-- **Curated Links & Tools:** [`resources/links-and-tools.md`](resources/links-and-tools.md) — Official ICAI portals (`learning.icai.org`, `ai.icai.org`, SAs, Code of Ethics), AI platforms, and public dataset sources.
-- **Playbooks & Checklists:** [`ca-prompt-pack.md`](resources/guides/ca-prompt-pack.md), [`ai-verification-checklist.md`](resources/guides/ai-verification-checklist.md), and [`notebooklm-rtp-playbook.md`](resources/guides/notebooklm-rtp-playbook.md).
-- **Synthetic Practice Datasets:** [`employee-bonus-sample.csv`](resources/datasets/employee-bonus-sample.csv), [`gst-purchase-vs-2b.csv`](resources/datasets/gst-purchase-vs-2b.csv), and [`compliance-sample.ics`](resources/datasets/compliance-sample.ics).
-- **Starter Automations:** [`workbook-index-builder.bas`](resources/automations/workbook-index-builder.bas) (Excel VBA), [`gstr1-reminder.gs`](resources/automations/gstr1-reminder.gs) (Google Apps Script), and [`pdf_redactor.py`](resources/automations/pdf_redactor.py) (PyMuPDF).
+- **Curated Links & Tools:** [`resources/links-and-tools.md`](./resources/links-and-tools.md) — Official ICAI portals (`learning.icai.org`, `ai.icai.org`, SAs, Code of Ethics), AI platforms, and public dataset sources.
+- **Playbooks & Checklists:** [`ca-prompt-pack.md`](./resources/guides/ca-prompt-pack.md), [`ai-verification-checklist.md`](./resources/guides/ai-verification-checklist.md), and [`notebooklm-rtp-playbook.md`](./resources/guides/notebooklm-rtp-playbook.md).
+- **Synthetic Practice Datasets:** [`employee-bonus-sample.csv`](./resources/datasets/employee-bonus-sample.csv), [`gst-purchase-vs-2b.csv`](./resources/datasets/gst-purchase-vs-2b.csv), and [`compliance-sample.ics`](./resources/datasets/compliance-sample.ics).
+- **Starter Automations:** [`workbook-index-builder.bas`](./resources/automations/workbook-index-builder.bas) (Excel VBA), [`gstr1-reminder.gs`](./resources/automations/gstr1-reminder.gs) (Google Apps Script), and [`pdf_redactor.py`](./resources/automations/pdf_redactor.py) (PyMuPDF).
 
 ---
 
@@ -61,6 +72,7 @@ Explore the [`resources/`](resources/README.md) directory for ready-to-use pract
 icai-aura-notes/
 ├── index.html                        # Semantic HTML5 guide + SEO/OpenGraph metadata
 ├── assets/
+│   ├── logo.svg                      # Minimalist editorial project mark
 │   ├── css/
 │   │   └── styles.css                # Editorial typography, ledger tables, responsive & print styles
 │   └── js/
@@ -72,14 +84,17 @@ icai-aura-notes/
 │   ├── datasets/
 │   └── automations/
 ├── .github/
-│   ├── ISSUE_TEMPLATE/
-│   │   ├── bug_report.md             # UI / broken link / script issue template
-│   │   └── content_update.md         # Statutory amendment / syllabus / typo update template
-│   └── pull_request_template.md
+│   ├── workflows/ci.yml              # Automated HTML/JS/Python/dataset validation on push & PR
+│   ├── ISSUE_TEMPLATE/               # Structured YAML bug, content-update & feature forms + config.yml
+│   ├── CODEOWNERS
+│   ├── PULL_REQUEST_TEMPLATE.md
+│   └── dependabot.yml
+├── CHANGELOG.md
 ├── CODE_OF_CONDUCT.md
 ├── CONTRIBUTING.md
 ├── LICENSE
 ├── SECURITY.md
+├── SUPPORT.md
 └── README.md
 ```
 
@@ -99,6 +114,13 @@ python -m http.server 8080
 ```
 
 Then open [http://localhost:8080](http://localhost:8080) in your browser.
+
+### Local validation checks (same as CI)
+
+```bash
+node --check assets/js/app.js
+python -m py_compile resources/automations/pdf_redactor.py
+```
 
 ---
 
@@ -120,8 +142,8 @@ Deployed automatically to **Cloudflare Pages** directly from the `main` branch:
 
 ---
 
-## Contributing & License
+## Contributing, Support & License
 
-Contributions from fellow CA students and developers (typos, statutory applicability notes, broken links, or supplementary `resources/`) are welcome—see [CONTRIBUTING.md](CONTRIBUTING.md).
-
-Released under the [MIT License](LICENSE).
+- Questions or ideas? Check [SUPPORT.md](./SUPPORT.md) or [CHANGELOG.md](./CHANGELOG.md).
+- Contributions (typos, statutory applicability notes, broken links, or synthetic `resources/`) are welcome—see [CONTRIBUTING.md](./CONTRIBUTING.md) and our [Code of Conduct](./CODE_OF_CONDUCT.md).
+- Released under the [MIT License](./LICENSE).

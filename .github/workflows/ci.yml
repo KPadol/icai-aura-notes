@@ -1,0 +1,82 @@
+name: CI
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  validate:
+    name: Validate static site & resources
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "20"
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Check JavaScript syntax
+        run: |
+          node --check assets/js/app.js
+          node --check < resources/automations/gstr1-reminder.gs
+
+      - name: Check Python syntax
+        run: python -m py_compile resources/automations/pdf_redactor.py
+
+      - name: Validate HTML anchors, Markdown links, datasets & media hygiene
+        run: |
+          python - <<'EOF'
+          import csv
+          import re
+          from pathlib import Path
+
+          root = Path(".")
+
+          # 1. Ensure no media, transcripts, or PDFs are committed
+          bad_exts = {".mp4", ".mp3", ".wav", ".srt", ".vtt", ".pdf", ".ipynb"}
+          bad_files = [
+              str(p) for p in root.rglob("*")
+              if p.is_file() and ".git" not in p.parts and p.suffix.lower() in bad_exts
+          ]
+          assert not bad_files, f"Disallowed files found: {bad_files}"
+
+          # 2. Validate HTML anchors & local assets
+          html = (root / "index.html").read_text(encoding="utf-8")
+          ids = set(re.findall(r'\bid="([^"]+)"', html))
+          missing_anchors = [h for h in re.findall(r'href="#([^"]+)"', html) if h not in ids]
+          assert not missing_anchors, f"Broken HTML anchors: {missing_anchors}"
+          for _, val in re.findall(r'(href|src)="([^"]+)"', html):
+              if not val.startswith(("#", "http://", "https://", "data:")):
+                  assert (root / val).exists(), f"Missing local asset: {val}"
+
+          # 3. Validate Markdown relative links
+          for md in root.rglob("*.md"):
+              if ".git" in md.parts:
+                  continue
+              txt = md.read_text(encoding="utf-8")
+              for target in re.findall(r'\]\(([^)]+)\)', txt):
+                  if target.startswith(("http://", "https://", "mailto:", "#")):
+                      continue
+                  path_part = target.split("#", 1)[0]
+                  assert (md.parent / path_part).resolve().exists(), f"Broken link in {md}: {target}"
+
+          # 4. Validate synthetic datasets
+          with (root / "resources/datasets/employee-bonus-sample.csv").open(encoding="utf-8") as f:
+              emp = list(csv.DictReader(f))
+          assert len(emp) == 12
+          with (root / "resources/datasets/gst-purchase-vs-2b.csv").open(encoding="utf-8") as f:
+              gst = list(csv.DictReader(f))
+          assert len(gst) == 8
+
+          ics = (root / "resources/datasets/compliance-sample.ics").read_text(encoding="utf-8")
+          assert ics.startswith("BEGIN:VCALENDAR") and ics.strip().endswith("END:VCALENDAR")
+          assert ics.count("BEGIN:VEVENT") == 4 and ics.count("END:VEVENT") == 4
+
+          print("All static site, resource, and hygiene checks passed.")
+          EOF

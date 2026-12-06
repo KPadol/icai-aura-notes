@@ -1,0 +1,25 @@
+name: Content or statutory update
+description: Suggest a statutory amendment, ICAI syllabus update, or typo correction
+labels: ["documentation", "needs-triage"]
+body:
+  - type: input
+    id: module-ref
+    attributes:
+      label: Module / Lesson Reference
+      placeholder: "e.g., Module 03 · 3.2 Review an income-tax computation"
+    validations:
+      required: true
+  - type: textarea
+    id: update-details
+    attributes:
+      label: What needs updating?
+      description: Describe the typo, unclear workflow step, or Finance Act / ICAI update.
+    validations:
+      required: true
+  - type: textarea
+    id: source-ref
+    attributes:
+      label: Official Source / Reference
+      description: Link to the applicable ICAI publication, bare act, or government notification.
+    validations:
+      required: true
